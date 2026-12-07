@@ -1,0 +1,11 @@
+{
+ "page": "index.html",
+ "url": null,
+ "root": null,
+ "kind": "tech",
+ "category": "Seedrohne",
+ "primary": "Unterlagen anfordern",
+ "rounds": 3,
+ "start": "2026-12-07T13:46:13.919Z",
+ "by": "gate.mjs --start"
+}

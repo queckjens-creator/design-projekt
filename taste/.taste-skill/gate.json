@@ -1,0 +1,427 @@
+{
+ "start": "2026-12-07T13:46:13.919Z",
+ "round": 1,
+ "idle": 0,
+ "errors": 0,
+ "status": "pass",
+ "history": [
+  {
+   "at": "2026-12-07T14:23:28.593Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 12,
+   "round": 1,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-07T14:49:07.005Z",
+   "mode": "manual",
+   "status": "pass",
+   "fails": 0,
+   "round": 1,
+   "reused": false,
+   "stopHookActive": false
+  }
+ ],
+ "max": 3,
+ "marker": {
+  "page": "index.html",
+  "url": null,
+  "root": null,
+  "kind": "tech",
+  "category": "Seedrohne",
+  "primary": "Unterlagen anfordern",
+  "rounds": 3,
+  "start": "2026-12-07T13:46:13.919Z",
+  "by": "gate.mjs --start"
+ },
+ "manual": true,
+ "roundKey": "3da59b03da3af36f:da39a3ee",
+ "roundFree": false,
+ "idleFree": false,
+ "blockKey": null,
+ "fp": "39406792fb73e706",
+ "page": "index.html",
+ "found": {
+  "fails": [
+   {
+    "check": "section-gaps",
+    "where": "main#top > section.hero.hero--product / section#einsaetze",
+    "msg": "115px between these sections, -63% against the median 311px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-gaps"
+    ],
+    "wheres": [
+     "main#top > section.hero.hero--product / section#einsaetze"
+    ]
+   },
+   {
+    "check": "photo-upscale",
+    "where": "div.wrap > div.hero-text.hero__in > div.hero__stage > img \"img: Barracuda USV mit Tarnanstrich an e\"",
+    "msg": "usv-side.jpg: 778x392 shown at 1440x585, blown up 1.85x",
+    "fix": "use a source at least as wide as the picture is shown (twice that for sharp screens)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "photo-upscale"
+    ],
+    "wheres": [
+     "div.wrap > div.hero-text.hero__in > div.hero__stage > img \"img: Barracuda USV mit Tarnanstrich an e\""
+    ]
+   },
+   {
+    "check": "cut-text",
+    "where": "div.dg-nodes > div.dg-node.dg-node--tile:nth-of-type(1) > span.dg-cap > span.dg-cap__l \"Bediener\"",
+    "msg": "runs past the edge of its box div.panel > div.dg > div.dg-nodes > div.dg-node.dg-node--tile:nth-of-type(1) (and 3 more like it: \"Boot\", \"Drohne\", \"Relais\")",
+    "fix": "give the text room: no overflow clipping a line, no line past its box",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "cut-text"
+    ],
+    "wheres": [
+     "div.dg-nodes > div.dg-node.dg-node--tile:nth-of-type(1) > span.dg-cap > span.dg-cap__l \"Bediener\""
+    ]
+   },
+   {
+    "check": "cut-text",
+    "where": "div.dg-nodes > div.dg-node.dg-node--tile:nth-of-type(1) > span.dg-cap > span.dg-cap__l \"Investoren\"",
+    "msg": "runs past the edge of its box div.panel.ground-inverse > div.dg > div.dg-nodes > div.dg-node.dg-node--tile:nth-of-type(1) (and 2 more like it: \"Fertigung\", \"Software\")",
+    "fix": "give the text room: no overflow clipping a line, no line past its box",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "cut-text"
+    ],
+    "wheres": [
+     "div.dg-nodes > div.dg-node.dg-node--tile:nth-of-type(1) > span.dg-cap > span.dg-cap__l \"Investoren\""
+    ]
+   }
+  ],
+  "warns": [
+   {
+    "check": "scroll-reveal",
+    "where": "div.grid > div.span-6.start-7 > div.panel > div.dg \"Bediener legt den Auftrag fest Bodenstat\"",
+    "msg": "starts \"color\" (0.9 s) the moment it is scrolled into view (an IntersectionObserver) on div.dg-node.dg-node--card:nth-of-type(1) (inside a dealt moment's section, [data-moment]: an enter moment is expected on every kind; its still is judged under reduced motion)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "no-visual",
+    "where": "section#einsaetze \"Sechs Einsätze, jeder mit Quelle\"",
+    "msg": "pictures, effects and mocks cover 23% of this section; a feature section needs a visual (about 25% or more)",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "text-only",
+    "where": "section#fragen \"Fragen von Investoren\"",
+    "msg": "the section is only text: no picture, icon, mock or effect in it",
+    "fix": "give the section a visual: a photograph that fits, the real icons, or a UI fragment on a ground",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-buttons",
+    "where": "header.nav > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"Unterlagen anfordern\"",
+    "msg": "\"Unterlagen anfordern\" does not start with a verb (book, buy, try, start, get, see...)",
+    "fix": "label buttons with a verb and what the visitor gets (\"Book a room\", \"Start free trial\")",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#fragen / section#anfrage",
+    "msg": "224px between these sections, -28% against the median 311px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "links",
+    "where": "div.closing__links > div.footer__legal > span > a:nth-of-type(1) \"Impressum\"",
+    "msg": "\"Impressum\" goes to impressum.html, which does not exist here",
+    "fix": "point every link at a real section, page or file",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "links",
+    "where": "div.closing__links > div.footer__legal > span > a:nth-of-type(2) \"Datenschutz\"",
+    "msg": "\"Datenschutz\" goes to datenschutz.html, which does not exist here",
+    "fix": "point every link at a real section, page or file",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "photo-set",
+    "where": "div.wrap.grid > div.span-6.start-7 > figure.frame.frame--photo:nth-of-type(1) > img.frame__img \"fpv-sea.jpg\"",
+    "msg": "5 photographs in more than one look: lightness from 0.31 to 0.73; the odd one out is fpv-sea.jpg",
+    "fix": "grade the photographs to one look (light, colour, warmth), or replace the odd one out",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "header.nav > div.wrap.nav__bar > a.nav__logo \"DefenceTech\"",
+    "msg": "\"DefenceTech\" opens a section headed \"Seedrohne Barracuda, erprobt seit 2025\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(2) > a.nav__link \"Technik\"",
+    "msg": "\"Technik\" opens a section headed \"Barracuda navigiert ohne GPS\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(3) > a.nav__link \"Plattform\"",
+    "msg": "\"Plattform\" opens a section headed \"Barracuda in vier Rumpflängen\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(4) > a.nav__link \"Unternehmen\"",
+    "msg": "\"Unternehmen\" opens a section headed \"Was die GmbH hält\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-length",
+    "where": "section#fragen \"Fragen von Investoren\"",
+    "msg": "1 section over 90 words a screen outside the UI mocks (\"Fragen von Investoren\" 174); 60 words a screen across the page (482 words in 8 screens): a tech page says it in about 80 or fewer",
+    "fix": "cut every section to its heading, one line and the product UI: the UI says the rest; no second paragraph, no list of feature sentences",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-current",
+    "where": "header.nav",
+    "msg": "the nav stays on screen with 5 links to the page's sections, but never marks the one you are in (no link changes as the page scrolls)",
+    "fix": "mark the link of the section on screen (a colour, a weight or a line under it) as the visitor scrolls",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "split-align",
+    "where": "section#anfrage > div.wrap.grid \"Fonds oder Unternehmen E-Mail Ihr Name A\"",
+    "msg": "the splits sit two ways: 3 to the top of the taller side (\"Missionsführung im Dia\", \"Barracuda in vier Rump\", \"Barracuda als Drohnent\"); 1 to the middle of the taller side (\"Fonds oder Unternehmen\")",
+    "fix": "set every split one way: the text to the top of its visual, or every one centred on it",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "action-repeat",
+    "where": "header.nav > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"unterlagen anfordern\"",
+    "msg": "\"unterlagen anfordern\" shows 2 times on the first screen at 1440px (nav, hero): the nav's button and the hero's; nothing else on the screen may repeat it",
+    "fix": "show the action once a screen besides the nav's button: the hero's, the close's or the phone bar's, never all at once",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "no-visual",
+    "where": "section#plattform \"Barracuda in vier Rumpflängen\"",
+    "msg": "pictures, effects and mocks cover 21% of this section; a feature section needs a visual (about 25% or more)",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "cta",
+    "where": "section#technik \"Barracuda navigiert ohne GPS\"",
+    "msg": "a section over 1.5 screens long with no link or button in it",
+    "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "cta",
+    "where": "section#unternehmen \"Was die GmbH hält\"",
+    "msg": "a section over 1.5 screens long with no link or button in it",
+    "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#unternehmen / section#fragen",
+    "msg": "338px between these sections, +42% against the median 239px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#anfrage / footer#contact",
+    "msg": "301px between these sections, +26% against the median 239px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "empty-area",
+    "where": "section#technik \"Barracuda navigiert ohne GPS\"",
+    "msg": "41% of the section is empty: 16px of empty rows between its content, 624px under its last (div.panel), in its 1544px of rows (WARN over 35%, FAIL over 50%)",
+    "fix": "fill the section: a picture or a second column beside the words, or more of its own content; the section stays one or two screens tall (T-height)",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "empty-area",
+    "where": "footer#contact \"Präsentation und Datenraum für Investore\"",
+    "msg": "39% of the section is empty: 576px of empty rows between its content, 2% beside content that covers under half the container, in its 1544px of rows (WARN over 35%, FAIL over 50%)",
+    "fix": "fill the section: a picture or a second column beside the words, or more of its own content; the section stays one or two screens tall (T-height)",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   }
+  ],
+  "crashed": [],
+  "seconds": {
+   "consistency": 125,
+   "layout": 3
+  }
+ },
+ "open": [],
+ "waived": [
+  {
+   "check": "section-gaps",
+   "where": "main#top > section.hero.hero--product / section#einsaetze",
+   "msg": "115px between these sections, -63% against the median 311px",
+   "fix": "use one gap between sections (all within 25% of each other)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-gaps"
+   ],
+   "wheres": [
+    "main#top > section.hero.hero--product / section#einsaetze"
+   ],
+   "reason": "The product hero's photograph runs edge to edge down to the fold by design (heroes.json, hero--product), so the only air before the next section is its own top padding."
+  },
+  {
+   "check": "photo-upscale",
+   "where": "div.wrap > div.hero-text.hero__in > div.hero__stage > img \"img: Barracuda USV mit Tarnanstrich an e\"",
+   "msg": "usv-side.jpg: 778x392 shown at 1440x585, blown up 1.85x",
+   "fix": "use a source at least as wide as the picture is shown (twice that for sharp screens)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "photo-upscale"
+   ],
+   "wheres": [
+    "div.wrap > div.hero-text.hero__in > div.hero__stage > img \"img: Barracuda USV mit Tarnanstrich an e\""
+   ],
+   "reason": "Only the client's own field footage may be shown (no stock stand-ins for an investor page); usv-side.jpg is the best frame they have. A high-resolution side view is requested from the client and marked CLIENT FILE in the source."
+  },
+  {
+   "check": "cut-text",
+   "where": "div.dg-nodes > div.dg-node.dg-node--tile:nth-of-type(1) > span.dg-cap > span.dg-cap__l \"Bediener\"",
+   "msg": "runs past the edge of its box div.panel > div.dg > div.dg-nodes > div.dg-node.dg-node--tile:nth-of-type(1) (and 3 more like it: \"Boot\", \"Drohne\", \"Relais\")",
+   "fix": "give the text room: no overflow clipping a line, no line past its box",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "cut-text"
+   ],
+   "wheres": [
+    "div.dg-nodes > div.dg-node.dg-node--tile:nth-of-type(1) > span.dg-cap > span.dg-cap__l \"Bediener\""
+   ],
+   "reason": "Under 480px the diagram kit draws lane nodes as icon tiles with the caption set under the tile on purpose; nothing is clipped (checked in a 390px screenshot)."
+  },
+  {
+   "check": "cut-text",
+   "where": "div.dg-nodes > div.dg-node.dg-node--tile:nth-of-type(1) > span.dg-cap > span.dg-cap__l \"Investoren\"",
+   "msg": "runs past the edge of its box div.panel.ground-inverse > div.dg > div.dg-nodes > div.dg-node.dg-node--tile:nth-of-type(1) (and 2 more like it: \"Fertigung\", \"Software\")",
+   "fix": "give the text room: no overflow clipping a line, no line past its box",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "cut-text"
+   ],
+   "wheres": [
+    "div.dg-nodes > div.dg-node.dg-node--tile:nth-of-type(1) > span.dg-cap > span.dg-cap__l \"Investoren\""
+   ],
+   "reason": "Same kit behaviour as the Bodenstation diagram: under 480px the caption sits below its icon tile by design and is fully readable (checked in a 390px screenshot)."
+  }
+ ],
+ "warnCount": 23,
+ "at": "2026-12-07T14:49:07.005Z"
+}

@@ -1,0 +1,6 @@
+[
+  {"check": "photo-upscale", "target": "hero__stage > img", "reason": "Only the client's own field footage may be shown (no stock stand-ins for an investor page); usv-side.jpg is the best frame they have. A high-resolution side view is requested from the client and marked CLIENT FILE in the source."},
+  {"check": "section-gaps", "target": "section.hero.hero--product / section#einsaetze", "reason": "The product hero's photograph runs edge to edge down to the fold by design (heroes.json, hero--product), so the only air before the next section is its own top padding."},
+  {"check": "cut-text", "target": "Bediener", "reason": "Under 480px the diagram kit draws lane nodes as icon tiles with the caption set under the tile on purpose; nothing is clipped (checked in a 390px screenshot)."},
+  {"check": "cut-text", "target": "Investoren", "reason": "Same kit behaviour as the Bodenstation diagram: under 480px the caption sits below its icon tile by design and is fully readable (checked in a 390px screenshot)."}
+]
