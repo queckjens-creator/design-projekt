@@ -4,15 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>DefenceTech Systems GmbH – Barracuda USV</title>
-<meta name="description" content="DefenceTech Systems GmbH, Berlin – rights holder of Barracuda USV, a modular uncrewed surface vessel with HDPE hull, in operational use in Ukraine. Military, civil and humanitarian applications. Information for investors and partners.">
+<meta name="description" content="Barracuda USV: a modular uncrewed surface vessel in service with Ukrainian units since 2025, every mission on record with its source. Marketed exclusively by DefenceTech Systems GmbH, Berlin. Information for investors.">
 <meta name="robots" content="index,follow">
-<meta name="theme-color" content="#0f1115">
+<meta name="theme-color" content="#f8fafb">
+<link rel="preload" href="fonts/geologica-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="fonts/fonts.css">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/site.css">
+<link rel="icon" href="img/mark.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="DefenceTech Systems GmbH">
 <meta property="og:title" content="DefenceTech Systems GmbH – Barracuda USV">
-<meta property="og:description" content="Berlin-based rights holder of Barracuda USV – a modular uncrewed surface vessel with welded HDPE hull, in operational use in Ukraine. Military, civil and humanitarian applications. Information for investors and partners.">
+<meta property="og:description" content="Barracuda USV: a modular uncrewed surface vessel in service with Ukrainian units since 2025, every mission on record with its source. Marketed exclusively by DefenceTech Systems GmbH, Berlin. Information for investors.">
 <meta property="og:url" content="https://www.defencetech-systems.de/">
 <meta property="og:image" content="https://www.defencetech-systems.de/img/hero-poster.jpg">
 <meta property="og:image:alt" content="Barracuda USV on the water">
@@ -21,687 +23,314 @@
 <meta property="og:locale:alternate" content="uk_UA">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="DefenceTech Systems GmbH – Barracuda USV">
-<meta name="twitter:description" content="Berlin-based rights holder of Barracuda USV – a modular uncrewed surface vessel with HDPE hull. Military, civil and humanitarian applications.">
+<meta name="twitter:description" content="Barracuda USV: a modular uncrewed surface vessel in service with Ukrainian units since 2025, every mission on record with its source. Marketed exclusively by DefenceTech Systems GmbH, Berlin. Information for investors.">
 <meta name="twitter:image" content="https://www.defencetech-systems.de/img/hero-poster.jpg">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "DefenceTech Systems GmbH",
-  "legalName": "DefenceTech Systems GmbH",
-  "url": "https://www.defencetech-systems.de/",
-  "logo": "https://www.defencetech-systems.de/favicon.svg",
-  "image": "https://www.defencetech-systems.de/img/hero-poster.jpg",
-  "description": "Berlin-based rights holder of Barracuda USV, a modular uncrewed surface vessel with welded HDPE hull for military, civil and humanitarian applications.",
-  "email": "office@defencetech-systems.de",
-  "telephone": "+49 30 300 149 3060",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Pariser Platz 6 a",
-    "postalCode": "10117",
-    "addressLocality": "Berlin",
-    "addressCountry": "DE"
-  },
-  "identifier": [
-    { "@type": "PropertyValue", "propertyID": "Handelsregister", "value": "HRB 286334 B, Amtsgericht Charlottenburg" },
-    { "@type": "PropertyValue", "propertyID": "NCAGE", "value": "CNMK0" }
-  ],
-  "founder": { "@type": "Person", "name": "Jens Queck", "jobTitle": "Managing Director" },
-  "knowsAbout": ["Uncrewed surface vessels", "Maritime autonomy", "GNSS-independent navigation", "Humanitarian demining", "Hydrographic survey"]
-}
-</script>
-<style>
-:root{--bg:#0f1115;--bg2:#13161c;--panel:#1a1e26;--panel2:#20252f;--line:#2a313c;--text:#f3f5f8;--muted:#9aa5b4;--dim:#6b7684;
---blue:#3b82f6;--amber:#f59e0b;--teal:#2dd4bf;--cyan:#22d3ee;--mono:"JetBrains Mono",ui-monospace,monospace}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--text);font:16px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-a{color:var(--cyan);text-decoration:none}
-img{max-width:100%;display:block}
-.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
-.gridbg{background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:44px 44px}
-/* header */
-header{position:sticky;top:0;z-index:50;background:rgba(15,17,21,.9);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
-.brand{display:flex;align-items:center;gap:10px;color:var(--text);font-weight:700;font-size:17px;white-space:nowrap}
-.brand small{display:block;font:500 10px var(--mono);color:var(--dim);letter-spacing:.12em;text-transform:uppercase}
-.links{display:flex;gap:18px;font-size:13.5px;font-weight:500}.links a{white-space:nowrap}
-.links a{color:var(--muted)}.links a:hover{color:var(--text)}
-.right{display:flex;align-items:center;gap:10px}
-.lang{display:flex;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:2px}
-.lang button{background:transparent;border:0;color:var(--muted);font:600 12px var(--mono);padding:6px 9px;border-radius:6px;cursor:pointer}
-.lang button.on{background:var(--panel2);color:var(--cyan)}
-.burger{display:none;background:var(--panel);border:1px solid var(--line);border-radius:8px;width:40px;height:38px;color:var(--text);cursor:pointer}
-.mnav{display:none;flex-direction:column;padding:8px 24px 20px;border-top:1px solid var(--line)}
-.mnav a{color:var(--text);padding:12px 0;border-bottom:1px solid var(--line);font-weight:500}
-.mnav.open{display:flex}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 22px;border-radius:10px;font-weight:600;font-size:15px;border:1px solid transparent;transition:background .15s,border-color .15s}
-.btn.p{background:#fff;color:#0b0d10}.btn.p:hover{background:#dfe6ee}
-.btn.o{border-color:rgba(59,130,246,.6);color:#93c5fd;background:rgba(59,130,246,.08)}.btn.o:hover{border-color:var(--blue)}
-.btn.sm{padding:9px 14px;font-size:13px}
-/* hero */
-.hero{padding:72px 0 40px}
-.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center}
-.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(59,130,246,.35);background:rgba(59,130,246,.08);color:#93c5fd;font-size:13px;font-weight:500;padding:6px 14px;border-radius:999px;margin-bottom:22px}
-h1{font-size:clamp(34px,5.2vw,62px);line-height:1.08;font-weight:800;letter-spacing:-.025em}
-h1 em{font-style:normal;color:var(--cyan)}
-.lead{color:var(--muted);font-size:clamp(16px,1.5vw,18px);margin:22px 0 30px;max-width:600px}
-.btns{display:flex;gap:12px;flex-wrap:wrap}
-.chips{display:flex;flex-wrap:wrap;gap:18px;margin-top:30px;font:500 12px var(--mono);color:var(--muted);letter-spacing:.04em}
-.chips span{display:inline-flex;align-items:center;gap:8px}
-.chips i{width:8px;height:8px;border-radius:50%;display:inline-block}
-.hud{position:relative;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#0b0d10;aspect-ratio:4/3}
-.hud img,.hud video{width:100%;height:100%;object-fit:cover;filter:saturate(.85);display:block}
-.hud:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(11,13,16,.85))}
-.corner{position:absolute;width:26px;height:26px;border:2px solid var(--cyan);z-index:2}
-.c1{top:12px;left:12px;border-right:0;border-bottom:0}.c2{top:12px;right:12px;border-left:0;border-bottom:0}.c3{bottom:12px;left:12px;border-right:0;border-top:0}.c4{bottom:12px;right:12px;border-left:0;border-top:0}
-.hudlabel{position:absolute;left:24px;bottom:22px;z-index:2;font:500 12px var(--mono);color:#cfe9f3;letter-spacing:.06em}
-.hudtag{position:absolute;right:24px;top:22px;z-index:2;font:600 11px var(--mono);color:var(--teal);background:rgba(11,13,16,.7);border:1px solid rgba(45,212,191,.4);padding:4px 8px;border-radius:6px}
-/* stats */
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:56px}
-.stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px 22px;position:relative}
-.stat:after{content:"";position:absolute;top:14px;right:14px;width:7px;height:7px;border-radius:50%;background:var(--c,var(--blue))}
-.stat .lbl{font:600 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--c,var(--blue))}
-.stat b{display:block;font-size:30px;font-weight:700;margin:6px 0 2px;letter-spacing:-.02em}
-.stat small{color:var(--muted);font-size:13px;line-height:1.4;display:block}
-/* sections */
-section{padding:96px 0}
-section.alt{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.sh{text-align:center;max-width:780px;margin:0 auto 52px}
-.kicker{font:600 12px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--cyan);margin-bottom:12px}
-h2{font-size:clamp(28px,3.6vw,44px);line-height:1.12;font-weight:800;letter-spacing:-.02em}
-.sh p{color:var(--muted);font-size:17px;margin-top:14px}
-.grid{display:grid;gap:20px}
-.g4{grid-template-columns:repeat(4,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.g2{grid-template-columns:repeat(2,1fr)}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:28px;transition:border-color .2s,transform .2s}
-.card:hover{border-color:#3a4452;transform:translateY(-2px)}
-.card h3{font-size:19px;font-weight:700;margin:18px 0 8px;line-height:1.3}
-.card p{color:var(--muted);font-size:15px}
-.ic{width:48px;height:48px;border-radius:12px;display:grid;place-items:center}
-.ic.b{background:rgba(59,130,246,.12);color:var(--blue)}.ic.a{background:rgba(245,158,11,.12);color:var(--amber)}.ic.t{background:rgba(45,212,191,.12);color:var(--teal)}.ic.c{background:rgba(34,211,238,.12);color:var(--cyan)}
-.card.a{border-color:rgba(245,158,11,.25)}.card.t{border-color:rgba(45,212,191,.22)}.card.b{border-color:rgba(59,130,246,.25)}
-.ch{display:flex;align-items:center;gap:16px}
-.ch h3{margin:0}
-.list{list-style:none;margin-top:22px;display:grid;gap:12px}
-.list li{display:grid;grid-template-columns:16px 1fr;gap:10px;color:var(--muted);font-size:15px}
-.list li:before{content:"›";font-weight:700;color:var(--k,var(--blue))}
-.card.a .list{--k:var(--amber)}.card.t .list{--k:var(--teal)}
-.band{margin-top:20px;background:var(--panel2);border:1px solid var(--line);border-radius:14px;padding:30px;text-align:center}
-.band h3{font-size:20px;margin-bottom:18px}
-.band .row{display:flex;justify-content:center;gap:48px;flex-wrap:wrap;color:var(--muted)}
-.band .row span{display:inline-flex;align-items:center;gap:10px}
-/* record */
-.rec{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.ev{display:flex;flex-direction:column;gap:10px;background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--k,var(--teal));border-radius:12px;padding:20px 22px;color:var(--text);transition:border-color .2s}
-.ev:hover{border-color:var(--k,var(--teal))}
-.ev .d{font:600 12px var(--mono);color:var(--k,var(--teal));letter-spacing:.08em}
-.ev .h{font-weight:700;font-size:17px;line-height:1.35}
-.ev .src{font-size:12px;color:var(--muted);margin-top:auto}
-.recnote{text-align:center;color:var(--dim);font-size:13px;margin-top:22px}
-@media(max-width:1020px){.rec{grid-template-columns:1fr 1fr}}
-@media(max-width:640px){.rec{grid-template-columns:1fr}}
-.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:40px}
-.gal figure{position:relative;border-radius:12px;overflow:hidden;border:1px solid var(--line);aspect-ratio:4/3;background:#0b0d10}
-.gal img{width:100%;height:100%;object-fit:cover}
-.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 12px 10px;font:500 11px var(--mono);letter-spacing:.04em;color:#dbe7ef;background:linear-gradient(transparent,rgba(0,0,0,.8))}
-@media(max-width:1020px){.gal{grid-template-columns:1fr 1fr}}
-/* platform */
-.split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
-.feat{display:grid;gap:14px;margin-top:26px}
-.feat div{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
-.feat b{display:block;font-weight:600;margin-bottom:2px}
-.feat span{color:var(--muted);font-size:14px}
-.fleet{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px;margin-top:56px}
-.fleet svg{width:100%;height:auto;display:block}
-.fl{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:10px}
-.fl div{background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:16px}
-.fl b{font-size:22px;display:block}
-.fl em{font:600 11px var(--mono);letter-spacing:.06em;text-transform:uppercase;font-style:normal;color:var(--cyan);display:block;margin:4px 0 8px}
-.fl p{color:var(--muted);font-size:14px}
-.tag{display:inline-block;font:500 11px var(--mono);color:var(--dim);margin-top:14px;letter-spacing:.04em}
-/* structure */
-.sflow{display:none;gap:10px;justify-items:stretch}.sflow div{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px}.sflow b{display:block}.sflow small{color:var(--muted)}.sflow .core{border-color:var(--cyan);background:#0f2a33}.sflow .arr{background:none;border:0;padding:0;text-align:center;color:var(--dim);font:500 11px var(--mono)}
-.struct svg{width:100%;height:auto;display:block}
-/* media */
-.media{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.m{display:flex;flex-direction:column;justify-content:space-between;gap:16px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px;color:var(--text);transition:border-color .2s}
-.m:hover{border-color:var(--blue)}
-.m .t{font-weight:600;line-height:1.4}
-.m .s{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:12px;color:var(--muted)}
-.badge{font:600 10px var(--mono);letter-spacing:.08em;text-transform:uppercase;padding:3px 8px;border-radius:999px;background:rgba(45,212,191,.12);color:var(--teal);white-space:nowrap}
-.badge.off{background:rgba(59,130,246,.14);color:#93c5fd}
-/* faq */
-.faq{max-width:860px;margin:0 auto}
-details{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px 22px;margin-bottom:12px}
-summary{cursor:pointer;font-weight:600;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:16px}
-summary::-webkit-details-marker{display:none}
-summary:after{content:"+";color:var(--cyan);font-size:22px;line-height:1}
-details[open] summary:after{content:"–"}
-details p{color:var(--muted);margin-top:12px}
-/* cta */
-.cta{position:relative;border-radius:18px;padding:56px;background:linear-gradient(135deg,rgba(59,130,246,.16),rgba(34,211,238,.06) 60%),var(--panel);border:1px solid var(--line);display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center}
-.cta p{color:var(--muted);margin:14px 0 26px}
-.addr{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:22px;font-size:15px;color:var(--muted);line-height:1.8}
-.addr b{color:var(--text);font-size:17px}
-.addr .mono{font-family:var(--mono);font-size:13px}
-.note{font-size:12px;color:var(--dim);margin-top:28px;max-width:900px}
-footer{border-top:1px solid var(--line);padding:28px 0;color:var(--dim);font-size:13px}
-footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-footer a{color:var(--muted)}
-/* responsive */
-@media(max-width:1240px){.links,.right .btn{display:none}.burger{display:block}}
-@media(max-width:1020px){.hero-grid,.split,.cta{grid-template-columns:1fr}.g4,.stats,.fl{grid-template-columns:1fr 1fr}.g3,.media{grid-template-columns:1fr 1fr}.hud{aspect-ratio:16/10}}
-@media(max-width:640px){.wrap{padding:0 18px}.hero{padding:40px 0 24px}section{padding:64px 0}.g4,.g3,.g2,.media,.fl{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr;gap:10px}.stat{padding:16px}.stat b{font-size:24px}.card{padding:22px}.cta{padding:28px}.btns .btn{width:100%}.brand small{display:none}.band .row{flex-direction:column;gap:14px;align-items:flex-start}.sh{text-align:left}.fleet{padding:14px}.fleet>svg,.struct{display:none}.sflow{display:grid}}
-</style>
 <link rel="canonical" href="https://www.defencetech-systems.de/">
 <link rel="alternate" hreflang="en" href="https://www.defencetech-systems.de/">
 <link rel="alternate" hreflang="de" href="https://www.defencetech-systems.de/de.html">
 <link rel="alternate" hreflang="uk" href="https://www.defencetech-systems.de/ua.html">
 <link rel="alternate" hreflang="x-default" href="https://www.defencetech-systems.de/">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"DefenceTech Systems GmbH","url":"https://www.defencetech-systems.de/","logo":"https://www.defencetech-systems.de/favicon.svg","email":"office@defencetech-systems.de","telephone":"+49 30 3001493060","address":{"@type":"PostalAddress","streetAddress":"Pariser Platz 6 a","postalCode":"10117","addressLocality":"Berlin","addressCountry":"DE"},"identifier":[{"@type":"PropertyValue","propertyID":"NCAGE","value":"CNMK0"},{"@type":"PropertyValue","propertyID":"Handelsregister","value":"HRB 286334 B, Amtsgericht Charlottenburg"}],"sameAs":["https://www.linkedin.com/company/defencetech-systems"]}</script>
-<script id="wix-site-script" src="https://manage.wix.com/_api/headless-business-setup/v1/headless-business/site-script.js" data-client-id="e664092c-5c8a-4b44-aa4d-40a04360433e" async></script></head>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"DefenceTech Systems GmbH","legalName":"DefenceTech Systems GmbH","url":"https://www.defencetech-systems.de/","logo":"https://www.defencetech-systems.de/img/mark.svg","image":"https://www.defencetech-systems.de/img/hero-poster.jpg","description":"Barracuda USV: a modular uncrewed surface vessel in service with Ukrainian units since 2025, every mission on record with its source. Marketed exclusively by DefenceTech Systems GmbH, Berlin. Information for investors.","email":"office@defencetech-systems.de","telephone":"+49 30 300 149 3060","address":{"@type":"PostalAddress","streetAddress":"Pariser Platz 6 a","postalCode":"10117","addressLocality":"Berlin","addressCountry":"DE"},"identifier":[{"@type":"PropertyValue","propertyID":"Handelsregister","value":"HRB 286334 B, Amtsgericht Charlottenburg"},{"@type":"PropertyValue","propertyID":"NCAGE","value":"CNMK0"}],"knowsAbout":["Uncrewed surface vessels","Maritime autonomy","GNSS-independent navigation"]}</script>
+<script id="wix-site-script" src="https://manage.wix.com/_api/headless-business-setup/v1/headless-business/site-script.js" data-client-id="e664092c-5c8a-4b44-aa4d-40a04360433e" async></script>
+</head>
 <body>
-<header>
- <div class="wrap nav">
-  <a class="brand" href="#top">
-   <svg width="30" height="34" viewBox="0 0 30 34" fill="none" aria-hidden="true"><path d="M15 1 28 6v10c0 8-5.6 14.2-13 17C7.6 30.2 2 24 2 16V6L15 1Z" fill="#1a1e26" stroke="#3b82f6" stroke-width="2"/><path d="M7 19c4-1 7-4 9-9 1 4 3 7 7 8-5 1-8 3-9 7-1-3-3-5-7-6Z" fill="#22d3ee"/></svg>
-   <span>DefenceTech<small>Systems GmbH</small></span>
-  </a>
-  <nav class="links"><a href="#record" data-i="navrec">Combat record</a><a href="#why" data-i="nav1">Investment case</a><a href="#capabilities" data-i="navcap">Capabilities</a><a href="#platform" data-i="nav2">Platform</a><a href="#technology" data-i="nav3">Technology</a><a href="#company" data-i="nav4">Company</a><a href="#evidence" data-i="nav5">Media</a><a href="#investors" data-i="nav6">Investors</a></nav>
-  <div class="right">
-   <div class="lang"><button data-l="de">DE</button><button data-l="en">EN</button><button data-l="uk">UA</button></div>
-   <a class="btn p sm" href="#contact" data-i="navcta">Investor access</a>
-   <button class="burger" aria-label="Menu" onclick="document.getElementById('mnav').classList.toggle('open')">☰</button>
+<a class="skip" href="#inhalt">Skip to content</a>
+<header class="top">
+  <div class="neat" aria-hidden="true"></div>
+  <div class="bar">
+    <a class="brand" href="#top"><span class="b-name">DefenceTech</span><span class="b-sub">Systems GmbH</span></a>
+    <nav class="nav" id="nav" aria-label="Menu"><a href="#einsaetze">Missions</a><a href="#investment">Investment</a><a href="#plattform">Platform</a><a href="#technologie">Technology</a><a href="#unternehmen">Company</a><a href="#investoren">Investors</a></nav>
+    <div class="bar-r">
+      <nav class="langs" aria-label="Language"><a aria-current="true" lang="en" title="English">EN</a><a href="de.html" lang="de" hreflang="de" data-lang="de" title="Deutsch">DE</a><a href="ua.html" lang="uk" hreflang="uk" data-lang="uk" title="Українська">УКР</a></nav>
+      <a class="btn sm" href="#kontakt">Request materials</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" data-open="Menu" data-close="Close menu"><span class="mb-i" aria-hidden="true"></span><span class="mb-l">Menu</span></button>
+    </div>
   </div>
- </div>
- <nav class="mnav" id="mnav" onclick="this.classList.remove('open')"><a href="#record" data-i="navrec">Combat record</a><a href="#why" data-i="nav1">Investment case</a><a href="#capabilities" data-i="navcap">Capabilities</a><a href="#platform" data-i="nav2">Platform</a><a href="#technology" data-i="nav3">Technology</a><a href="#company" data-i="nav4">Company</a><a href="#evidence" data-i="nav5">Media</a><a href="#investors" data-i="nav6">Investors</a><a href="#contact" data-i="navcta">Investor access</a></nav>
 </header>
 
-<main id="top">
-<div class="hero gridbg"><div class="wrap">
- <div class="hero-grid">
-  <div>
-   <span class="pill">◈ <span data-i="eye">Combat-proven uncrewed maritime systems · Berlin</span></span>
-   <h1 data-i="h1">Proven in combat. Modular by design. <em>Ready to scale for Europe.</em></h1>
-   <p class="lead" data-i="lead">Barracuda USV is a modular uncrewed surface vessel in operational use with Ukrainian forces – with documented successes against Russian boats and positions. DefenceTech Systems GmbH in Berlin holds the rights to the programme and is your point of contact for investment. Manufacturing takes place in Ukraine.</p>
-   <div class="btns"><a class="btn p" href="#contact" data-i="cta1">Request investor materials</a><a class="btn o" href="#record" data-i="cta2">View the combat record</a></div>
-   <div class="chips"><span><i style="background:var(--teal)"></i><span data-i="ch1">In active service since 2025</span></span><span><i style="background:var(--blue)"></i><span data-i="ch2">Change of ownership cleared under § 58 AWV</span></span><span><i style="background:var(--amber)"></i>NCAGE CNMK0</span></div>
-  </div>
-  <div class="hud"><video src="img/hero.mp4" poster="img/hero-poster.jpg" autoplay muted loop playsinline aria-label="Barracuda USV"></video><span class="corner c1"></span><span class="corner c2"></span><span class="corner c3"></span><span class="corner c4"></span><span class="hudtag" data-i="hudtag">● FIELD USE · UA</span><span class="hudlabel">BARRACUDA USV · HDPE · MODULAR</span></div>
- </div>
- <div class="stats">
-  <div class="stat" style="--c:var(--teal)"><span class="lbl" data-i="l1">Combat use</span><b>2025</b><small data-i="s1">First documented operational use by Ukrainian units</small></div>
-  <div class="stat" style="--c:var(--blue)"><span class="lbl" data-i="l2">Navy</span><b>07/2026</b><small data-i="s2">Official demonstration by the Ukrainian Navy</small></div>
-  <div class="stat" style="--c:var(--amber)"><span class="lbl" data-i="l3">FDI screening</span><b>§ 58 AWV</b><small data-i="s3">Change of ownership cleared by Germany's Federal Ministry for Economic Affairs and Energy (BMWE), October 2026</small></div>
-  <div class="stat" style="--c:var(--cyan)"><span class="lbl" data-i="l4">Sources</span><b>12</b><small data-i="s5">Public sources document operational use and results</small></div>
- </div>
-</div></div>
+<main id="inhalt">
+  <section class="hero" id="top">
+    <div class="chart" aria-hidden="false"><svg class="chart-svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Schematic nautical chart of the lower Dnipro with six numbered notes on documented missions from 08/2025 to 07/2026.">
+    <defs>
+      <pattern id="marsh" width="14" height="10" patternUnits="userSpaceOnUse"><path d="M2 8h4M8 3h4" stroke="#8a9a6a" stroke-width="1" stroke-linecap="round"/></pattern>
+    </defs>
+    <rect class="land" x="-20" y="-20" width="1640" height="940"/>
+    <path class="marsh" d="M980 600 C1080 590 1220 610 1320 600 C1420 592 1520 604 1620 598 L1620 650 C1500 640 1400 652 1300 646 C1200 640 1080 630 980 640 Z"/>
+    <g class="grat"><line x1="200" y1="0" x2="200" y2="900"/><line x1="400" y1="0" x2="400" y2="900"/><line x1="600" y1="0" x2="600" y2="900"/><line x1="800" y1="0" x2="800" y2="900"/><line x1="1000" y1="0" x2="1000" y2="900"/><line x1="1200" y1="0" x2="1200" y2="900"/><line x1="1400" y1="0" x2="1400" y2="900"/><line x1="0" y1="150" x2="1600" y2="150"/><line x1="0" y1="300" x2="1600" y2="300"/><line x1="0" y1="450" x2="1600" y2="450"/><line x1="0" y1="600" x2="1600" y2="600"/><line x1="0" y1="750" x2="1600" y2="750"/></g>
+    <path class="water" d="M-20 596 C80 606 150 588 240 598 C340 610 430 584 520 596 C610 608 680 588 738 556 C770 536 790 498 800 455 C812 400 790 340 815 290 C838 238 868 190 866 120 C864 70 876 30 882 -20 L938 -20 C934 40 924 90 926 135 C929 202 890 252 870 300 C850 350 870 410 854 470 C842 520 826 560 806 600 C880 636 970 652 1060 646 C1160 640 1262 664 1380 656 C1460 651 1540 664 1620 658 L1620 704 C1540 712 1460 698 1380 704 C1262 712 1160 694 1060 698 C960 704 880 694 800 706 C720 718 640 738 560 748 C480 758 420 776 380 806 C350 828 342 852 300 862 C258 870 236 892 230 920 L-20 920 Z"/>
+    <path class="deep" d="M-20 728 C70 734 150 760 196 806 C226 836 236 880 238 920 L-20 920 Z"/>
+    <path class="contour" d="M-20 664 C100 668 190 650 300 662 C420 676 520 652 640 668"/><path class="contour c10" d="M-20 698 C60 702 120 712 170 742"/>
+    <path class="coast" d="M-20 596 C80 606 150 588 240 598 C340 610 430 584 520 596 C610 608 680 588 738 556 C770 536 790 498 800 455 C812 400 790 340 815 290 C838 238 868 190 866 120 C864 70 876 30 882 -20 L938 -20 C934 40 924 90 926 135 C929 202 890 252 870 300 C850 350 870 410 854 470 C842 520 826 560 806 600 C880 636 970 652 1060 646 C1160 640 1262 664 1380 656 C1460 651 1540 664 1620 658 L1620 704 C1540 712 1460 698 1380 704 C1262 712 1160 694 1060 698 C960 704 880 694 800 706 C720 718 640 738 560 748 C480 758 420 776 380 806 C350 828 342 852 300 862 C258 870 236 892 230 920 L-20 920 Z"/>
+    <path class="isle" d="M1500 676 C1524 669 1556 671 1576 678 C1556 686 1524 687 1500 676 Z"/><path class="isle" d="M600 700 C624 692 656 694 676 700 C656 709 624 710 600 700 Z"/>
+    <g class="sound"><text x="60" y="700">6</text><text x="150" y="690">7</text><text x="110" y="760">9</text><text x="40" y="820">14</text><text x="190" y="840">12</text><text x="260" y="640">3</text><text x="330" y="655">4</text><text x="400" y="640">4</text><text x="520" y="640">5</text><text x="560" y="690">6</text><text x="610" y="660">5</text><text x="300" y="700">5</text><text x="470" y="720">3</text><text x="640" y="700">4</text><text x="690" y="655">3</text><text x="850" y="170">3</text><text x="1470" y="682">3</text><text x="1400" y="676">2</text><text x="810" y="540">4</text><text x="240" y="780">8</text></g>
+    <g class="names">
+      <text class="w riv" x="0" y="0" transform="translate(888 194) rotate(-82)">Lower Dnipro</text>
+      <text class="w" x="300" y="634">Dnipro–Bug estuary</text>
+      <text class="w big" x="30" y="900">Black Sea</text>
+      <text class="l" x="1000" y="772">Kherson region</text>
+    </g>
+    <g class="rose" transform="translate(1500 800)">
+      <circle r="62"/><circle r="50"/>
+      <path d="M0 -58 L7 0 L0 58 L-7 0 Z"/><path d="M-58 0 L0 -7 L58 0 L0 7 Z" class="rose-w"/>
+      <text y="-70" text-anchor="middle">N</text>
+    </g>
+    <g class="marks"><a class="mark" href="#n1" data-n="1" aria-label="Mission 1, 08/2025" style="--i:1">
+      <g transform="translate(868 236)"><circle class="mk-halo" r="24"/><circle class="mk-dot" r="15"/><text class="mk-n" y="5.5">1</text></g>
+      <text class="mk-date" x="894" y="242" text-anchor="start">08/2025</text></a>
+<a class="mark" href="#n2" data-n="2" aria-label="Mission 2, 12/2025" style="--i:2">
+      <g transform="translate(836 452)"><circle class="mk-halo" r="24"/><circle class="mk-dot" r="15"/><text class="mk-n" y="5.5">2</text></g>
+      <text class="mk-date" x="862" y="458" text-anchor="start">12/2025</text></a>
+<a class="mark" href="#n3" data-n="3" aria-label="Mission 3, 12/2025" style="--i:3">
+      <g transform="translate(790 640)"><circle class="mk-halo" r="24"/><circle class="mk-dot" r="15"/><text class="mk-n" y="5.5">3</text></g>
+      <text class="mk-date" x="816" y="646" text-anchor="start">12/2025</text></a>
+<a class="mark" href="#n4" data-n="4" aria-label="Mission 4, 04/2026" style="--i:4">
+      <g transform="translate(960 676)"><circle class="mk-halo" r="24"/><circle class="mk-dot" r="15"/><text class="mk-n" y="5.5">4</text></g>
+      <text class="mk-date" x="986" y="682" text-anchor="start">04/2026</text></a>
+<a class="mark" href="#n5" data-n="5" aria-label="Mission 5, 07/2026" style="--i:5">
+      <g transform="translate(1130 678)"><circle class="mk-halo" r="24"/><circle class="mk-dot" r="15"/><text class="mk-n" y="5.5">5</text></g>
+      <text class="mk-date" x="1156" y="684" text-anchor="start">07/2026</text></a>
+<a class="mark" href="#n6" data-n="6" aria-label="Mission 6, 07/2026" style="--i:6">
+      <g transform="translate(1272 682)"><circle class="mk-halo" r="24"/><circle class="mk-dot" r="15"/><text class="mk-n" y="5.5">6</text></g>
+      <text class="mk-date" x="1272" y="734" text-anchor="middle">07/2026</text></a></g>
+  </svg></div>
+    <div class="hero-in">
+      <div class="cartouche">
+        <h1>Proven in operation. <span>Every mission on record.</span></h1>
+        <p class="lead">Barracuda USV is a modular uncrewed surface vessel, in service with Ukrainian units since 2025. DefenceTech Systems GmbH in Berlin markets it exclusively and is preparing a financing round for European investors.</p>
+        <p class="pub">DefenceTech Systems GmbH · Berlin · As of 12/2026</p>
+        <a class="btn cart-cta" href="#anfrage">Request materials</a>
+        <a class="to-rec" href="#einsaetze"><svg class="ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg>Read the six missions</a>
+      </div>
+      <aside class="notice-box" id="anfrage" aria-labelledby="fh">
+        <h2 id="fh">Request investor materials</h2>
+        <p>After a non-disclosure agreement you receive the investor deck, the data room and a call with management.</p>
+        <form class="inq" id="f1" novalidate data-subject="Investor inquiry – {org}" data-body="Fund/company: {org}
+Name: {name}
+Investor type: {type}
+Email: {email}
 
-<section id="record" class="alt"><div class="wrap">
- <div class="sh"><div class="kicker" data-i="krec">Combat record</div><h2 data-i="h2rec">Proven in combat</h2><p data-i="p2rec">Barracuda is not a prototype. It is in service with Ukrainian marines and coastal defence units, and its results are on the public record. Every milestone below links to its source.</p></div>
- <div class="rec" id="rec"><a class="ev" style="--k:var(--blue)" href="https://armyinform.com.ua/2025/08/23/morskyj-hyzhak-iz-shi-speczpryznachenczi-pokazaly-kater-yakyj-sami-zbuduvaly-dlya-vijny/" target="_blank" rel="noopener"><span class="d">08/2025</span><span class="h">Introduced into service by a Ukrainian coastal defence brigade</span><span class="src">ArmyInform · 23.08.2025 ↗</span></a><a class="ev" style="--k:var(--teal)" href="https://armyinform.com.ua/2025/12/24/barracuda-znyshhyla-rosijskyj-choven-z-kulemetom-chergova-uspishna-akcziya-na-dnipri/" target="_blank" rel="noopener"><span class="d">12/2025</span><span class="h">Russian boat with machine-gun crew destroyed on the Dnipro</span><span class="src">ArmyInform · 24.12.2025 ↗</span></a><a class="ev" style="--k:var(--teal)" href="https://maritime-executive.com/article/video-ukraine-s-usv-barracuda-damages-russian-patrol-boat-in-river-attack" target="_blank" rel="noopener"><span class="d">12/2025</span><span class="h">Russian patrol boat damaged in a river attack</span><span class="src">Maritime Executive ↗</span></a><a class="ev" style="--k:var(--blue)" href="https://www.ukrinform.net/rubric-ato/4108568-barracuda-usv-combining-human-expertise-with-artificial-intelligence.html" target="_blank" rel="noopener"><span class="d">04/2026</span><span class="h">State news agency reports on AI-assisted field operations</span><span class="src">Ukrinform · 03.04.2026 ↗</span></a><a class="ev" style="--k:var(--amber)" href="https://armyinform.com.ua/2026/07/15/spershu-nary-potim-fpv-morpihy-pokazaly-yak-barakuda-nyshhyt-ukryttya-voroga/" target="_blank" rel="noopener"><span class="d">07/2026</span><span class="h">First official demonstration by the Ukrainian Navy: multi-stage attack with strike, rocket and drone-carrier modules</span><span class="src">ArmyInform · 15.07.2026 ↗</span></a><a class="ev" style="--k:var(--amber)" href="https://www.kyivpost.com/post/80680" target="_blank" rel="noopener"><span class="d">07/2026</span><span class="h">Survives a Lancet attack and launches FPV strikes from the water in the Kherson region</span><span class="src">Kyiv Post · 07/2026 ↗</span></a></div>
- <p class="recnote" data-i="recnote">Further operational confirmations are available to investors in the data room.</p>
- <div class="gal">
-  <figure><img src="img/hero-poster.jpg" alt="" loading="lazy"><figcaption data-i="g1">Barracuda USV heading out on a mission</figcaption></figure>
-  <figure><img src="img/usv-mast.jpg" alt="" loading="lazy"><figcaption data-i="g2">Communications and relay mast</figcaption></figure>
-  <figure><img src="img/fpv-sea.jpg" alt="" loading="lazy"><figcaption data-i="g3">View from an FPV drone launched from Barracuda</figcaption></figure>
-  <figure><img src="img/usv-side.jpg" alt="" loading="lazy"><figcaption data-i="g4">Barracuda USV on river operations</figcaption></figure>
- </div>
-</div></section>
+{msg}" data-err-org="Please enter your fund or company." data-err-email="Please enter a valid email address, e.g. name@fund.com." data-copied="Copied">
+      <div class="fld"><label for="f1-org">Fund or company</label><input id="f1-org" name="org" autocomplete="organization" required aria-describedby="f1-org-err"><p class="err" id="f1-org-err" aria-live="polite"></p></div>
+      <div class="fld"><label for="f1-email">Email</label><input id="f1-email" name="email" type="email" autocomplete="email" required aria-describedby="f1-email-err"><p class="err" id="f1-email-err" aria-live="polite"></p></div>
+      <button class="btn" type="submit">Request materials</button>
+      <div class="sent" role="status" hidden><p><strong>Your email app is opening with the prepared request.</strong> Please send the message from there. If nothing opens, write directly to <a href="mailto:office@defencetech-systems.de">office@defencetech-systems.de</a>.</p><button type="button" class="copy">Copy address</button></div>
+    </form>
+        <p class="reply">We reply personally, usually within two business days.</p>
+      </aside>
+    </div>
+    <p class="chart-note">Schematic of the lower Dnipro operating area, Kherson region. No positions shown, not for navigation. Numbers refer to the documented missions.</p>
+  </section>
 
-<section id="why"><div class="wrap">
- <div class="sh"><div class="kicker" data-i="k1">Investment case</div><h2 data-i="h2a">Why invest in Barracuda USV</h2><p data-i="p2a">Modern naval warfare is decided by numbers, speed and cost. Barracuda delivers all three – and the Berlin GmbH gives European investors direct access to a combat-proven platform.</p></div>
- <div class="grid g4">
-  <div class="card"><div class="ic t"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 4 6v6c0 5 3.4 8.6 8 10 4.6-1.4 8-5 8-10V6z"/><path d="m9 12 2 2 4-4"/></svg></div><h3 data-i="w1h">Combat-proven, not a prototype</h3><p data-i="w1p">In active service with Ukrainian marines and coastal defence since 2025, with documented successes against Russian boats and positions.</p></div>
-  <div class="card"><div class="ic a"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></div><h3 data-i="w2h">Low unit cost, high impact</h3><p data-i="w2p">Welded HDPE hulls and modular payloads keep unit costs low. Navies can field Barracuda in numbers and replace losses quickly.</p></div>
-  <div class="card"><div class="ic b"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/></svg></div><h3 data-i="w3h">Clear structure under German law</h3><p data-i="w3p">You invest in a Berlin-based GmbH that holds the rights. The change of ownership has been cleared under § 58 AWV; the company holds NATO manufacturer code (NCAGE) CNMK0 and is registered in SAM.gov.</p></div>
-  <div class="card"><div class="ic c"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 9h6v6H9zM9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg></div><h3 data-i="w4h">One software layer for every hull</h3><p data-i="w4p">Ground control, navigation and mission software from a single stack – trained in more than 100,000 simulated operating hours and shared across all four hull sizes.</p></div>
- </div>
-</div></section>
+  <section class="sec rec" id="einsaetze" aria-labelledby="rec-h">
+    <div class="wrap">
+      <div class="sec-head"><h2 id="rec-h">Six missions, each with its source</h2><p>Barracuda is not a prototype. It is in service with Ukrainian marines and coastal defence units. The numbers match the notes on the chart; every entry links to its source.</p></div>
+      <ol class="notices" reversed>
+        <li class="notice" id="n6" data-n="6">
+          <span class="nt-n" aria-hidden="true">6</span>
+          <div class="nt-b"><p class="nt-d"><time>07/2026</time></p><p class="nt-t">Survives a Lancet attack and launches FPV drones from the water in the Kherson region</p>
+          <a class="nt-s" href="https://www.kyivpost.com/post/80680" target="_blank" rel="noopener noreferrer">Source: Kyiv Post · 07/2026<svg class="ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6"/></svg></a></div>
+        </li>
+        <li class="notice" id="n5" data-n="5">
+          <span class="nt-n" aria-hidden="true">5</span>
+          <div class="nt-b"><p class="nt-d"><time>07/2026</time></p><p class="nt-t">First official demonstration by the Ukrainian Navy: multi-stage attack with strike, rocket and drone-carrier modules</p>
+          <a class="nt-s" href="https://armyinform.com.ua/2026/07/15/spershu-nary-potim-fpv-morpihy-pokazaly-yak-barakuda-nyshhyt-ukryttya-voroga/" target="_blank" rel="noopener noreferrer">Source: ArmyInform · 15.07.2026<svg class="ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6"/></svg></a></div>
+        </li>
+        <li class="notice" id="n4" data-n="4">
+          <span class="nt-n" aria-hidden="true">4</span>
+          <div class="nt-b"><p class="nt-d"><time>04/2026</time></p><p class="nt-t">State news agency reports on AI-assisted field operations</p>
+          <a class="nt-s" href="https://www.ukrinform.net/rubric-ato/4108568-barracuda-usv-combining-human-expertise-with-artificial-intelligence.html" target="_blank" rel="noopener noreferrer">Source: Ukrinform · 03.04.2026<svg class="ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6"/></svg></a></div>
+        </li>
+        <li class="notice" id="n3" data-n="3">
+          <span class="nt-n" aria-hidden="true">3</span>
+          <div class="nt-b"><p class="nt-d"><time>12/2025</time></p><p class="nt-t">Russian patrol boat damaged in a river attack</p>
+          <a class="nt-s" href="https://maritime-executive.com/article/video-ukraine-s-usv-barracuda-damages-russian-patrol-boat-in-river-attack" target="_blank" rel="noopener noreferrer">Source: Maritime Executive<svg class="ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6"/></svg></a></div>
+        </li>
+        <li class="notice" id="n2" data-n="2">
+          <span class="nt-n" aria-hidden="true">2</span>
+          <div class="nt-b"><p class="nt-d"><time>12/2025</time></p><p class="nt-t">Russian boat with machine-gun crew destroyed on the Dnipro</p>
+          <a class="nt-s" href="https://armyinform.com.ua/2025/12/24/barracuda-znyshhyla-rosijskyj-choven-z-kulemetom-chergova-uspishna-akcziya-na-dnipri/" target="_blank" rel="noopener noreferrer">Source: ArmyInform · 24.12.2025<svg class="ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6"/></svg></a></div>
+        </li>
+        <li class="notice" id="n1" data-n="1">
+          <span class="nt-n" aria-hidden="true">1</span>
+          <div class="nt-b"><p class="nt-d"><time>08/2025</time></p><p class="nt-t">Introduced into service by a Ukrainian coastal defence brigade</p>
+          <a class="nt-s" href="https://armyinform.com.ua/2025/08/23/morskyj-hyzhak-iz-shi-speczpryznachenczi-pokazaly-kater-yakyj-sami-zbuduvaly-dlya-vijny/" target="_blank" rel="noopener noreferrer">Source: ArmyInform · 23.08.2025<svg class="ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6"/></svg></a></div>
+        </li>
+      </ol>
+      <p class="aside-note">Further operational confirmations and data are available to investors in the data room.</p>
+      <div class="field">
+        <figure class="fv">
+          <video id="fv" src="img/hero.mp4" poster="img/hero-poster.jpg" muted loop playsinline preload="metadata" aria-describedby="fv-c"></video>
+          <button class="vbtn" type="button" aria-pressed="false" data-play="Play video" data-pause="Pause video"><span class="vb-i" aria-hidden="true"></span><span class="vb-l">Pause video</span></button>
+          <figcaption id="fv-c">Barracuda USV heading out on a mission</figcaption>
+        </figure>
+        <figure><img src="img/usv-mast.jpg" alt="Communications and relay mast" loading="lazy" width="820" height="461"><figcaption>Communications and relay mast</figcaption></figure>
+        <figure><img src="img/fpv-sea.jpg" alt="View from an FPV drone launched from Barracuda" loading="lazy" width="820" height="461"><figcaption>View from an FPV drone launched from Barracuda</figcaption></figure>
+        <figure><img src="img/usv-side.jpg" alt="Barracuda USV on a river mission" loading="lazy" width="820" height="461"><figcaption>Barracuda USV on a river mission</figcaption></figure>
+        <p class="field-note"><strong>Field footage.</strong> Footage from Ukrainian units, Ukraine. Original quality from operations.</p>
+      </div>
+    </div>
+  </section>
 
-<section id="capabilities" class="alt"><div class="wrap">
- <div class="sh"><div class="kicker" data-i="kcap">Capabilities</div><h2 data-i="h2cap">Operational capabilities</h2><p data-i="p2cap">Water-based and airborne autonomous systems from one platform family – developed with the units that use them.</p></div>
- <div class="grid g3">
-  <div class="card b"><div class="ch"><div class="ic b"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/></svg></div><h3 data-i="cA">Forward operations</h3></div><ul class="list"><li data-i="cA1">Support for explosive ordnance disposal</li><li data-i="cA2">Reconnaissance and target tracking</li><li data-i="cA3">Autonomous operation without a data link</li><li data-i="cA4">Combined surface and air operations</li></ul></div>
-  <div class="card t"><div class="ch"><div class="ic t"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 8c3-2 5-2 8 0s5 2 8 0 3-1 4-1M2 13c3-2 5-2 8 0s5 2 8 0 3-1 4-1M2 18c3-2 5-2 8 0s5 2 8 0 3-1 4-1"/></svg></div><h3 data-i="cB">Maritime autonomous systems</h3></div><ul class="list"><li data-i="cB1">Uncrewed surface vessels (USV) in four sizes</li><li data-i="cB2">Drone launch from the water</li><li data-i="cB3">Communications relay for aerial drones</li><li data-i="cB4">Remotely operated and autonomous underwater vehicles (planned)</li></ul></div>
-  <div class="card a"><div class="ch"><div class="ic a"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21V9l5 4V9l5 4V5h4l1 16zM7 17h2M12 17h2"/></svg></div><h3 data-i="cC">Flexible production</h3></div><ul class="list"><li data-i="cC1">Welded HDPE hulls, CNC-cut</li><li data-i="cC2">On-demand 3D printing of components</li><li data-i="cC3">Frame and structural manufacturing</li><li data-i="cC4">Custom robotic engineering</li></ul></div>
- </div>
- <div class="band"><h3 data-i="civ">Civil and humanitarian applications</h3><div class="row"><span><span style="color:var(--blue)">✦</span><span data-i="civ1">Humanitarian demining and clearance of waterways</span></span><span><span style="color:var(--teal)">✦</span><span data-i="civ2">Survey and inspection with integrated aerial drones</span></span><span><span style="color:var(--blue)">✦</span><span data-i="civ3">Hydrographic survey of ports, rivers and fairways</span></span><span><span style="color:var(--teal)">✦</span><span data-i="civ4">Inspection of critical infrastructure: bridges, dams, quays, offshore wind, cables and pipelines</span></span><span><span style="color:var(--blue)">✦</span><span data-i="civ5">Port and site security for authorities and critical-infrastructure operators</span></span><span><span style="color:var(--teal)">✦</span><span data-i="civ6">Border and coastal surveillance for coast guards and police</span></span><span><span style="color:var(--blue)">✦</span><span data-i="civ7">Environmental monitoring: water quality, oil spills, water levels</span></span><span><span style="color:var(--teal)">✦</span><span data-i="civ8">Search-and-rescue support and flood reconnaissance</span></span></div></div>
-</div></section>
+  <section class="sec why" id="investment" aria-labelledby="why-h">
+    <div class="wrap why-grid">
+      <div>
+        <h2 id="why-h">Why Barracuda</h2>
+        <p class="intro">In modern naval warfare, numbers, speed and cost decide. Barracuda is built for all three, and the Berlin GmbH gives European investors direct access.</p>
+        <dl class="args">
+          <div><dt>In service, not in the lab</dt><dd>In service with Ukrainian units since 2025. Lessons from the front reach the next production batch in weeks, not years.</dd></div>
+          <div><dt>Low unit cost</dt><dd>Welded HDPE hulls and modular payloads keep costs low. Navies can field Barracuda in numbers and replace losses quickly.</dd></div>
+          <div><dt>One software for every hull</dt><dd>Ground station, navigation and mission control are identical across all four hull sizes. The fleet grows without redesigning a boat.</dd></div>
+        </dl>
+      </div>
+      <div class="figs">
+        <h3>Key figures</h3>
+        <table>
+          <tbody>
+            <tr><th scope="row">Financing round</th><td><span class="ph" title="Placeholder">[Stage · € X m]</span></td></tr><tr><th scope="row">Unit cost</th><td><span class="ph" title="Placeholder">[€ X–Y k per boat]</span></td></tr><tr><th scope="row">Boats built / in service</th><td><span class="ph" title="Placeholder">[N / N]</span></td></tr><tr><th scope="row">Production capacity</th><td><span class="ph" title="Placeholder">[N boats per month]</span></td></tr>
+          </tbody>
+        </table>
+        <p class="aside-note">Values in square brackets are placeholders and will be replaced before publication.</p>
+      </div>
+    </div>
+  </section>
 
-<section id="platform"><div class="wrap">
- <div class="split">
-  <div class="hud"><img src="img/usv-rear.jpg" alt="Barracuda USV"><span class="corner c1"></span><span class="corner c2"></span><span class="corner c3"></span><span class="corner c4"></span><span class="hudlabel" data-i="cap1">Barracuda USV · field use, Ukraine</span></div>
-  <div>
-   <div class="kicker" data-i="k2">Barracuda USV</div><h2 data-i="h2b">One modular platform, many missions</h2>
-   <div class="feat"><div><b data-i="f1h">HDPE thermoplastic hull</b><span data-i="f1p">Welded, coated, robust and easy to repair – no fibreglass. Suited to inland and coastal waters and designed for series production.</span></div><div><b data-i="f2h">Modular payloads</b><span data-i="f2p">Reconnaissance, survey, demining support, logistics and military configurations, including drone-carrier variants.</span></div><div><b data-i="f3h">Built for contested environments</b><span data-i="f3p">Designed to operate when satellite navigation is jammed or spoofed, with redundant communication links and relay capability.</span></div><div><b data-i="f4h">Drone carrier capability</b><span data-i="f4p">Surface vessels that launch FPV and reconnaissance drones and relay their signals – documented by Ukrainian marines in 2026.</span></div></div>
-  </div>
- </div>
- <div class="fleet">
-  <div class="sh" style="margin-bottom:20px"><div class="kicker" data-i="k2b">Hull family</div><h2 data-i="h2b2">Four hull sizes, one architecture</h2><p data-i="p2b2">The same software, controls and payload interfaces scale across four hull lengths. Fleet composition can be adapted to the mission without redesigning a hull.</p></div>
-  <svg viewBox="0 0 1100 220" aria-hidden="true">
-   <defs><linearGradient id="hg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#2a3442"/><stop offset="1" stop-color="#171c24"/></linearGradient></defs>
-   <line x1="0" y1="170" x2="1100" y2="170" stroke="#3b82f6" stroke-opacity=".4" stroke-dasharray="3 6"/>
-   <g transform="translate(40,0)"><path d="M0 150h120l30-22H8z" fill="url(#hg)" stroke="#22d3ee" stroke-width="1.5"/><path d="M0 150l4 20h112l34-42" fill="none" stroke="#22d3ee" stroke-width="1.5"/><rect x="14" y="112" width="18" height="16" fill="#1a1e26" stroke="#22d3ee"/><line x1="23" y1="112" x2="23" y2="92" stroke="#22d3ee"/></g>
-   <g transform="translate(250,0)"><path d="M0 150h160l40-28H8z" fill="url(#hg)" stroke="#22d3ee" stroke-width="1.5"/><path d="M0 150l4 20h152l44-48" fill="none" stroke="#22d3ee" stroke-width="1.5"/><rect x="14" y="104" width="22" height="18" fill="#1a1e26" stroke="#22d3ee"/><line x1="25" y1="104" x2="25" y2="78" stroke="#22d3ee"/><rect x="60" y="112" width="70" height="10" rx="2" fill="#f59e0b" fill-opacity=".3" stroke="#f59e0b"/><g fill="#f59e0b"><circle cx="100" cy="70" r="3"/><circle cx="125" cy="58" r="3"/></g></g>
-   <g transform="translate(500,0)"><path d="M0 150h200l48-32H8z" fill="url(#hg)" stroke="#22d3ee" stroke-width="1.5"/><path d="M0 150l4 20h192l52-52" fill="none" stroke="#22d3ee" stroke-width="1.5"/><rect x="14" y="98" width="24" height="20" fill="#1a1e26" stroke="#22d3ee"/><line x1="26" y1="98" x2="26" y2="70" stroke="#22d3ee"/><rect x="56" y="106" width="60" height="12" rx="2" fill="#f59e0b" fill-opacity=".3" stroke="#f59e0b"/><rect x="124" y="106" width="60" height="12" rx="2" fill="#f59e0b" fill-opacity=".3" stroke="#f59e0b"/><g fill="#f59e0b"><circle cx="110" cy="66" r="3"/><circle cx="140" cy="54" r="3"/><circle cx="170" cy="64" r="3"/></g></g>
-   <g transform="translate(790,0)"><path d="M0 150h250l50-38H8z" fill="url(#hg)" stroke="#22d3ee" stroke-width="1.5"/><path d="M0 150l4 20h242l54-58" fill="none" stroke="#22d3ee" stroke-width="1.5"/><rect x="14" y="86" width="40" height="26" fill="#1a1e26" stroke="#22d3ee"/><line x1="34" y1="86" x2="34" y2="52" stroke="#22d3ee"/><circle cx="34" cy="50" r="5" fill="none" stroke="#3b82f6"/><rect x="70" y="100" width="70" height="12" rx="2" fill="#f59e0b" fill-opacity=".3" stroke="#f59e0b"/><rect x="148" y="100" width="70" height="12" rx="2" fill="#f59e0b" fill-opacity=".3" stroke="#f59e0b"/><g fill="none" stroke="#2dd4bf" stroke-opacity=".7"><path d="M120 182q20 10 40 0"/><path d="M110 192q30 16 60 0"/><path d="M100 202q40 22 80 0"/></g></g>
-  </svg>
-  <div class="fl"><div><b>4.5 m</b><em data-i="h45">Light multi-role craft</em><p data-i="d45">Fast and shallow-draught – for reconnaissance, resupply of forward positions and casualty evacuation.</p></div><div><b>6 m</b><em data-i="h6">Recon & drone carrier</em><p data-i="d6">Integrated launch bay for 4–6 FPV or reconnaissance drones.</p></div><div><b>7.5 m</b><em data-i="h75">Endurance carrier</em><p data-i="d75">Two compartments for 8–12 drones or cargo – built for extended patrols.</p></div><div><b>10 m</b><em data-i="h10">Command vessel with sonar</em><p data-i="d10">Leads the fleet formation, carries 16–24 drones and is equipped with sonar for survey and mine detection.</p></div></div>
-  <span class="tag" data-i="fleetnote">Vessel family as per programme planning · technical data in the data room</span>
- </div>
-</div></section>
+  <section class="sec plat" id="plattform" aria-labelledby="plat-h">
+    <div class="wrap">
+      <div class="sec-head"><h2 id="plat-h">One platform, four hull lengths</h2><p>Software, controls and payload interface are the same on all four lengths, so the fleet is assembled for each mission, not re-engineered.</p></div>
+      <div class="hulls" data-sel="h6">
+        <figure class="hull-fig"><svg class="hulls-svg" viewBox="0 0 720 470" role="img" aria-label="Hull lengths at the same scale: 4,5 m, 6 m, 7,5 m, 10 m">
+    <line class="wl" x1="0" x2="720" y1="0" y2="0"/>
+    <g class="hull-row" data-h="h45" transform="translate(40 40)"><g class="hull-shape"><rect x="20" y="-2" width="44" height="10" rx="2"/><rect x="232" y="-10" width="12" height="18"/><path class="hull-body" d="M0 8 L262 8 L270 2 L270 14 C240 30 120 34 30 30 C14 26 4 18 0 8 Z"/></g>
+      <text class="hull-len" x="290" y="24">4,5 m</text></g><g class="hull-row" data-h="h6" transform="translate(40 132)"><g class="hull-shape"><rect x="40" y="-4" width="64" height="14" rx="2"/><rect class="bay" x="150" y="2" width="110" height="8"/><rect x="320" y="-12" width="14" height="22"/><path class="hull-body" d="M0 10 L352 10 L360 2 L360 16 C320 36 160 42 40 38 C18 34 6 22 0 10 Z"/></g>
+      <text class="hull-len" x="380" y="24">6 m</text></g><g class="hull-row" data-h="h75" transform="translate(40 224)"><g class="hull-shape"><rect x="44" y="-6" width="70" height="18" rx="2"/><rect class="bay" x="150" y="4" width="110" height="8"/><rect class="bay" x="280" y="4" width="110" height="8"/><rect x="412" y="-12" width="14" height="24"/><path class="hull-body" d="M0 12 L442 12 L450 2 L450 18 C400 42 200 50 50 46 C22 42 8 28 0 12 Z"/></g>
+      <text class="hull-len" x="470" y="24">7,5 m</text></g><g class="hull-row" data-h="h10" transform="translate(40 316)"><g class="hull-shape"><rect x="60" y="-12" width="96" height="26" rx="2"/><path d="M104 -12 V-64 M92 -50 H116" class="mast"/><rect class="bay" x="190" y="6" width="120" height="8"/><rect class="bay" x="330" y="6" width="120" height="8"/><rect class="bay" x="470" y="6" width="80" height="8"/><path class="sonar" d="M250 54 C260 70 300 70 310 54"/><path class="hull-body" d="M0 14 L592 14 L600 2 L600 20 C540 48 270 58 66 54 C30 50 10 32 0 14 Z"/></g>
+      <text class="hull-len" x="620" y="24">10 m</text></g>
+    <g class="scalebar"><rect x="40" y="420" width="60" height="8" class="sb-b"/><rect x="100" y="420" width="60" height="8" class="sb-w"/><rect x="160" y="420" width="60" height="8" class="sb-b"/><rect x="220" y="420" width="60" height="8" class="sb-w"/><rect x="280" y="420" width="60" height="8" class="sb-b"/><rect x="340" y="420" width="60" height="8" class="sb-w"/><rect x="400" y="420" width="60" height="8" class="sb-b"/><rect x="460" y="420" width="60" height="8" class="sb-w"/><rect x="520" y="420" width="60" height="8" class="sb-b"/><rect x="580" y="420" width="60" height="8" class="sb-w"/><text x="700" y="448" text-anchor="end">m</text><text x="40" y="448" text-anchor="middle">0</text><text x="160" y="448" text-anchor="middle">2</text><text x="280" y="448" text-anchor="middle">4</text><text x="400" y="448" text-anchor="middle">6</text><text x="520" y="448" text-anchor="middle">8</text><text x="640" y="448" text-anchor="middle">10</text></g>
+  </svg><figcaption>Hull lengths at the same scale</figcaption></figure>
+        <ul class="hull-list">
+          <li><button type="button" class="hull-pick" data-h="h45" aria-pressed="false"><span class="hp-len">4.5 m</span><span class="hp-role">Light multi-role craft</span></button>
+            <p>Fast and shallow-draught, for reconnaissance, resupply of forward positions and casualty evacuation.</p><p class="hp-dr">no launch bay</p></li>
+          <li><button type="button" class="hull-pick" data-h="h6" aria-pressed="true"><span class="hp-len">6 m</span><span class="hp-role">Recon and drone carrier</span></button>
+            <p>Integrated launch bay for 4–6 FPV or reconnaissance drones.</p><p class="hp-dr">4–6 drones</p></li>
+          <li><button type="button" class="hull-pick" data-h="h75" aria-pressed="false"><span class="hp-len">7.5 m</span><span class="hp-role">Endurance carrier</span></button>
+            <p>Two compartments for 8–12 drones or cargo, built for extended patrols.</p><p class="hp-dr">8–12 drones</p></li>
+          <li><button type="button" class="hull-pick" data-h="h10" aria-pressed="false"><span class="hp-len">10 m</span><span class="hp-role">Command vessel with sonar</span></button>
+            <p>Leads the formation, carries 16–24 drones and is equipped with sonar for survey and mine detection.</p><p class="hp-dr">16–24 drones</p></li>
+        </ul>
+      </div>
+      <p class="aside-note">Vessel family as per programme planning. Technical data in the data room.</p>
+      <dl class="feats">
+        <div><dt>HDPE hull</dt><dd>Welded, coated thermoplastic instead of fibreglass: robust, easy to repair and designed for series production. For inland and coastal waters.</dd></div><div><dt>Modular payloads</dt><dd>Reconnaissance, survey, demining support, logistics and military roles, including drone-carrier variants.</dd></div><div><dt>Built for electronic warfare</dt><dd>Operates when satellite navigation is jammed or spoofed, with redundant communication links and relay capability.</dd></div><div><dt>Drone carrier</dt><dd>Launches FPV and reconnaissance drones and relays their signal, documented by Ukrainian marines in 2026.</dd></div>
+      </dl>
+    </div>
+  </section>
 
-<section id="technology" class="alt"><div class="wrap">
- <div class="sh"><div class="kicker" data-i="k3b">Method</div><h2 data-i="h2c2">From the field into the product</h2><p data-i="p2c2">Development cycles measured in weeks, not years – driven by operational feedback.</p></div>
- <div class="grid g4">
-  <div class="card b"><div class="ic b"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg></div><h3 data-i="m1h">Field data</h3><p data-i="m1p">Requirements and data come directly from the units using the system.</p></div>
-  <div class="card a"><div class="ic a"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg></div><h3 data-i="m2h">Simulation</h3><p data-i="m2p">Training and testing in simulation based on real operating parameters.</p></div>
-  <div class="card t"><div class="ic t"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 2h6M10 2v14a2 2 0 0 0 4 0V2"/><path d="M10 9h4"/></svg></div><h3 data-i="m3h">Iterative testing</h3><p data-i="m3p">Continuous validation in controlled field tests.</p></div>
-  <div class="card b"><div class="ic b"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 15c-1.5 1.3-2 5-2 5s3.7-.5 5-2M9 12a22 22 0 0 1 11-9 22 22 0 0 1-9 11z"/><path d="M9 12 7 10l-3 1 2-4h5M12 15l2 2-1 3 4-2v-5"/></svg></div><h3 data-i="m4h">Operational deployment</h3><p data-i="m4p">Deployment with performance monitoring and fast adaptation.</p></div>
- </div>
- <div class="sh" style="margin-top:88px"><div class="kicker" data-i="k3">Technology</div><h2 data-i="h2c">The software layer</h2><p data-i="p2c">An AI-supported command and control system that keeps working under heavy jamming – the operator defines the mission and stays in control at all times.</p></div>
- <div class="grid g4">
-  <div class="card"><div class="ic c"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div><h3 data-i="t1h">Unified ground station</h3><p data-i="t1p">One terminal and one interface for surface vessels, aerial drones and relay units, with encrypted links.</p></div>
-  <div class="card"><div class="ic t"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 4 20l8-4 8 4z"/></svg></div><h3 data-i="t2h">Navigation without GNSS</h3><p data-i="t2p">Dead reckoning with inertial sensors (IMU) and camera-based map matching – even when GPS is jammed or spoofed.</p></div>
-  <div class="card"><div class="ic a"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h16v11H8l-4 4z"/></svg></div><h3 data-i="t3h">Mission management in plain language</h3><p data-i="t3p">Operators query status, telemetry and mission parameters through a conversational interface; after a loss of link, the system automatically reports on the outage period.</p></div>
-  <div class="card"><div class="ic b"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="5" cy="12" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="19" cy="18" r="2"/><path d="M7 11l10-4M7 13l10 4"/></svg></div><h3 data-i="t4h">Shared situational picture</h3><p data-i="t4p">Every sensor in the fleet contributes to one common operational picture.</p></div>
- </div>
-</div></section>
+  <section class="sec tech" id="technologie" aria-labelledby="tech-h">
+    <div class="wrap tech-grid">
+      <div>
+        <h2 id="tech-h">Command without a satellite signal</h2>
+        <p class="intro">An AI-supported command system that keeps working under heavy jamming. The operator sets the mission and stays in control at all times.</p>
+        <dl class="feats two">
+          <div><dt>Navigation without GNSS</dt><dd>Dead reckoning with inertial sensors and camera-based map matching, even when GPS is jammed or spoofed.</dd></div><div><dt>Unified ground station</dt><dd>One terminal and one interface for surface vessels, aerial drones and relay units, with encrypted links.</dd></div><div><dt>Mission control in dialogue</dt><dd>Operators query status, telemetry and mission parameters in dialogue; after a loss of link the system reports on that period automatically.</dd></div><div><dt>Shared situational picture</dt><dd>Sensor data from every vessel feeds one common picture.</dd></div>
+        </dl>
+      </div>
+      <div class="loop">
+        <h3>From the field into the product</h3>
+        <p>Development cycles of weeks, not years, driven by feedback from the units.</p>
+        <ol class="loop-steps">
+          <li><strong>Field data</strong><span>Requirements and data come straight from the units.</span></li><li><strong>Simulation</strong><span>Training and tests with real operating parameters.</span></li><li><strong>Testing</strong><span>Continuous validation in controlled field trials.</span></li><li><strong>Operation</strong><span>Performance review and fast adaptation.</span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
 
-<section id="company"><div class="wrap">
- <div class="sh"><div class="kicker" data-i="k4">Company</div><h2 data-i="h2d">Clear, investable structure</h2><p data-i="p2d">A German GmbH holds the rights and contracts; specialised partners deliver manufacturing and software.</p></div>
- <div class="fleet struct" style="margin-top:0">
-  <svg viewBox="0 0 1100 360" font-family="Inter, sans-serif" aria-hidden="true">
-   <g fill="none" stroke="#2a313c" stroke-width="1.5"><path d="M550 214v40H230v26M550 254h320v26"/></g>
-   <path d="M550 74v50" stroke="#3b82f6" stroke-width="1.5"/>
-   <rect x="400" y="14" width="300" height="60" rx="12" fill="#13161c" stroke="#3b82f6"/>
-   <text x="550" y="50" fill="#93c5fd" font-size="16" font-weight="600" text-anchor="middle" data-i="sv1">Investors</text>
-   <rect x="330" y="124" width="440" height="90" rx="14" fill="#0f2a33" stroke="#22d3ee" stroke-width="1.5"/>
-   <text x="550" y="160" fill="#f3f5f8" font-size="21" font-weight="700" text-anchor="middle">DefenceTech Systems GmbH</text>
-   <text x="550" y="188" fill="#67e8f9" font-size="14" text-anchor="middle" data-i="sv2">Berlin · rights holder, contracts, export, investor relations</text>
-   <rect x="60" y="280" width="340" height="66" rx="12" fill="#13161c" stroke="#f59e0b" stroke-opacity=".6"/>
-   <text x="230" y="307" fill="#f3f5f8" font-size="16" font-weight="600" text-anchor="middle" data-i="sv3">Manufacturing partner</text>
-   <text x="230" y="330" fill="#9aa5b4" font-size="13" text-anchor="middle" data-i="sv4">Mykolaiv, Ukraine · hull, integration, testing</text>
-   <rect x="700" y="280" width="340" height="66" rx="12" fill="#13161c" stroke="#2dd4bf" stroke-opacity=".6"/>
-   <text x="870" y="307" fill="#f3f5f8" font-size="16" font-weight="600" text-anchor="middle" data-i="sv5">Software partner</text>
-   <text x="870" y="330" fill="#9aa5b4" font-size="13" text-anchor="middle" data-i="sv6">Estonia · navigation, AI, communications</text>
-   <text x="566" y="104" fill="#3b82f6" font-size="12" font-family="JetBrains Mono, monospace" data-i="sv7">Equity</text>
-   <text x="566" y="242" fill="#9aa5b4" font-size="12" font-family="JetBrains Mono, monospace" data-i="sv8">Licences / development and production contracts</text>
-  </svg>
- </div>
-<div class="sflow"><div><b data-i="sv1">Investors</b></div><div class="arr">↓ <span data-i="sv7">Equity</span></div><div class="core"><b>DefenceTech Systems GmbH</b><small data-i="sv2">Berlin · rights holder, contracts, export, investor relations</small></div><div class="arr">↓ <span data-i="sv8">Licences / development and production contracts</span></div><div><b data-i="sv3">Manufacturing partner</b><small data-i="sv4">Mykolaiv, Ukraine · hull, integration, testing</small></div><div><b data-i="sv5">Software partner</b><small data-i="sv6">Estonia · navigation, AI, communications</small></div></div>
- <div class="grid g3" style="margin-top:20px">
-  <div class="card"><div class="ic c"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div><h3 data-i="c1h">Rights</h3><p data-i="c1p">The software and product rights to Barracuda USV are being transferred to the GmbH; contracts with the partners are in preparation.</p></div>
-  <div class="card"><div class="ic b"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></div><h3 data-i="c2h">Governance</h3><p data-i="c2p">Managing director: Jens Queck. Sole shareholder: Yurii Lamdan. Change of ownership cleared by BMWE under § 58 AWV, October 2026.</p></div>
-  <div class="card"><div class="ic t"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 14l3 3 5-5"/></svg></div><h3 data-i="c3h">Registrations</h3><p data-i="c3p">Commercial register HRB 286334 B (Local Court of Charlottenburg), NCAGE CNMK0, active registration in SAM.gov.</p></div>
- </div>
-</div></section>
+  <section class="sec co" id="unternehmen" aria-labelledby="co-h">
+    <div class="wrap">
+      <div class="sec-head"><h2 id="co-h">What the GmbH holds, and what follows</h2><p>Investors join a German GmbH. Here is where it stands, plainly.</p></div>
+      <div class="co-grid">
+        <div class="legend">
+          <h3>Legend</h3>
+          <p class="legend-key"><span><svg class="st" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7" class="st-full"/></svg>secured</span><span><svg class="st" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7" class="st-ring"/><path d="M10 3a7 7 0 0 1 0 14Z" class="st-half"/></svg>planned</span></p>
+          <ul>
+            <li><svg class="st" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7" class="st-full"/></svg><div><strong>Exclusive marketing rights</strong> <span class="st-l">secured</span><p>The GmbH markets Barracuda USV exclusively.</p></div></li>
+            <li class="is-open"><svg class="st" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7" class="st-ring"/><path d="M10 3a7 7 0 0 1 0 14Z" class="st-half"/></svg><div><strong>Software and product rights</strong> <span class="st-l">planned</span><p>The transfer to the GmbH is planned. Status and draft agreements are in the data room.</p></div></li>
+            <li><svg class="st" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7" class="st-full"/></svg><div><strong>German government clearance for foreign ownership</strong> <span class="st-l">secured</span><p>The change of ownership was cleared by the Federal Ministry for Economic Affairs and Energy under § 58 AWV in October 2026.</p></div></li>
+            <li><svg class="st" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7" class="st-full"/></svg><div><strong>Registered NATO supplier</strong> <span class="st-l">secured</span><p>Manufacturer code (NCAGE) CNMK0; active registration in the US procurement register SAM.gov.</p></div></li>
+            <li><svg class="st" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7" class="st-full"/></svg><div><strong>Commercial register</strong> <span class="st-l">secured</span><p>HRB 286334 B, Local Court Charlottenburg, Berlin.</p></div></li>
+          </ul>
+        </div>
+        <div class="struct">
+          <h3>Structure</h3>
+          <div class="st-diag">
+            <div class="node inv"><strong>Investors</strong></div>
+            <div class="link"><span>Equity</span></div>
+            <div class="node gmbh"><strong>DefenceTech Systems GmbH</strong><span>Berlin · marketing, contracts, export, investor relations</span></div>
+            <div class="link fork"><span>Contracts</span></div>
+            <div class="partners">
+              <div class="node"><strong>Manufacturing partner</strong><span>Mykolaiv, Ukraine · hull, integration, testing</span></div>
+              <div class="node"><strong>Software partner</strong><span>Estonia · navigation, AI, communications</span></div>
+            </div>
+          </div>
+          <p class="opsec">For security reasons we name team members and partner companies only after a non-disclosure agreement is signed.</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-<section id="evidence" class="alt"><div class="wrap">
- <div class="sh"><div class="kicker" data-i="k5">Media</div><h2 data-i="h2e">International coverage</h2><p data-i="p2e">Ukrainian official sources and international media report regularly on Barracuda. A selection:</p></div>
- <div class="media" id="media"><a class="m" href="https://armyinform.com.ua/2026/07/15/spershu-nary-potim-fpv-morpihy-pokazaly-yak-barakuda-nyshhyt-ukryttya-voroga/" target="_blank" rel="noopener"><span class="t">Ukrainian marines demonstrate a multi-stage Barracuda attack</span><span class="s"><span>ArmyInform · 15.07.2026</span><span class="badge off">Official</span></span></a><a class="m" href="https://armyinform.com.ua/2025/12/24/barracuda-znyshhyla-rosijskyj-choven-z-kulemetom-chergova-uspishna-akcziya-na-dnipri/" target="_blank" rel="noopener"><span class="t">Barracuda destroys a Russian boat on the Dnipro</span><span class="s"><span>ArmyInform · 24.12.2025</span><span class="badge off">Official</span></span></a><a class="m" href="https://www.ukrinform.net/rubric-ato/4108568-barracuda-usv-combining-human-expertise-with-artificial-intelligence.html" target="_blank" rel="noopener"><span class="t">Barracuda USV: combining human expertise with AI</span><span class="s"><span>Ukrinform · 03.04.2026</span><span class="badge off">Official</span></span></a><a class="m" href="https://youtu.be/XPSDAyNdhxw" target="_blank" rel="noopener"><span class="t">Barracuda completes its mission under enemy fire</span><span class="s"><span>40th Marine Brigade · YouTube · 2026</span><span class="badge off">Official</span></span></a><a class="m" href="https://www.kyivpost.com/post/80680" target="_blank" rel="noopener"><span class="t">Barracuda USVs survive Lancet attack and launch FPV drones</span><span class="s"><span>Kyiv Post · 07/2026</span><span class="badge ">Media</span></span></a><a class="m" href="https://united24media.com/war-in-ukraine/russia-hunted-the-barracudas-with-lancets-ukrainian-fpv-drones-rose-from-the-water-20900" target="_blank" rel="noopener"><span class="t">After the Lancet hunt: FPV drones launched from the water</span><span class="s"><span>UNITED24 Media · 2026</span><span class="badge ">Media</span></span></a><a class="m" href="https://www.twz.com/sea/ukraine-now-using-drone-boats-to-attack-russian-riverine-targets" target="_blank" rel="noopener"><span class="t">Drone boats used against Russian riverine targets</span><span class="s"><span>The War Zone · 26.12.2025</span><span class="badge ">Media</span></span></a><a class="m" href="https://en.defence-ua.com/analysis/inside_ukraines_barracuda_fleet_9_sea_drones_packing_fpvs_rockets_1_ton_warheads-16228.html" target="_blank" rel="noopener"><span class="t">Inside the Barracuda fleet: variants and payloads</span><span class="s"><span>Defense Express · 22.10.2025</span><span class="badge ">Media</span></span></a><a class="m" href="https://maritime-executive.com/article/video-ukraine-s-usv-barracuda-damages-russian-patrol-boat-in-river-attack" target="_blank" rel="noopener"><span class="t">Barracuda damages a Russian patrol boat</span><span class="s"><span>Maritime Executive · 12/2025</span><span class="badge ">Media</span></span></a><a class="m" href="https://youtu.be/TvoGbFJ_qjw" target="_blank" rel="noopener"><span class="t">BILD situation room: Ukraine's naval drones</span><span class="s"><span>BILD · YouTube · 2026</span><span class="badge ">Media</span></span></a><a class="m" href="https://most.ks.ua/en/news/url/hizhaki-na-vodi-morski-bezpilotniki-barakuda-nischat-voroga-na-hersonschini/" target="_blank" rel="noopener"><span class="t">Barracuda maritime drones in the Kherson region</span><span class="s"><span>MOST (Kherson) · 2026</span><span class="badge ">Media</span></span></a><a class="m" href="https://apostrophe.ua/society/accidents/ukrajinski-morpikhi-vdarili-po-rosijanakh-fpv-dronami-z-bezekipazhnikh-kateriv-jak-projshla-operatsija-.html" target="_blank" rel="noopener"><span class="t">Marines strike with FPV drones launched from uncrewed boats</span><span class="s"><span>Apostrophe · 2026</span><span class="badge ">Media</span></span></a></div>
-</div></section>
+  <section class="sec press" aria-labelledby="pr-h">
+    <div class="wrap press-grid">
+      <div><h2 id="pr-h">Coverage</h2><p>Beyond the sources in the mission list, further official and international outlets have reported:</p></div>
+      <ul class="press-list"><li><a href="https://youtu.be/XPSDAyNdhxw" target="_blank" rel="noopener noreferrer"><span class="pr-t">Barracuda completes its mission under enemy fire<svg class="ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6"/></svg></span><span class="pr-s">40th Marine Brigade · YouTube · 2026 · <em>official</em></span></a></li><li><a href="https://united24media.com/war-in-ukraine/russia-hunted-the-barracudas-with-lancets-ukrainian-fpv-drones-rose-from-the-water-20900" target="_blank" rel="noopener noreferrer"><span class="pr-t">After the Lancet hunt: FPV drones launched from the water<svg class="ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6"/></svg></span><span class="pr-s">UNITED24 Media · 2026</span></a></li><li><a href="https://www.twz.com/sea/ukraine-now-using-drone-boats-to-attack-russian-riverine-targets" target="_blank" rel="noopener noreferrer"><span class="pr-t">Drone boats used against Russian riverine targets<svg class="ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6"/></svg></span><span class="pr-s">The War Zone · 26.12.2025</span></a></li><li><a href="https://en.defence-ua.com/analysis/inside_ukraines_barracuda_fleet_9_sea_drones_packing_fpvs_rockets_1_ton_warheads-16228.html" target="_blank" rel="noopener noreferrer"><span class="pr-t">Inside the Barracuda fleet: variants and payloads<svg class="ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6"/></svg></span><span class="pr-s">Defense Express · 22.10.2025</span></a></li><li><a href="https://youtu.be/TvoGbFJ_qjw" target="_blank" rel="noopener noreferrer"><span class="pr-t">BILD situation room: Ukraine’s naval drones<svg class="ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6"/></svg></span><span class="pr-s">BILD · YouTube · 2026</span></a></li><li><a href="https://most.ks.ua/en/news/url/hizhaki-na-vodi-morski-bezpilotniki-barakuda-nischat-voroga-na-hersonschini/" target="_blank" rel="noopener noreferrer"><span class="pr-t">Barracuda maritime drones in the Kherson region<svg class="ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6"/></svg></span><span class="pr-s">MOST (Kherson) · 2026</span></a></li><li><a href="https://apostrophe.ua/society/accidents/ukrajinski-morpikhi-vdarili-po-rosijanakh-fpv-dronami-z-bezekipazhnikh-kateriv-jak-projshla-operatsija-.html" target="_blank" rel="noopener noreferrer"><span class="pr-t">Marines strike with FPV drones launched from uncrewed boats<svg class="ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6"/></svg></span><span class="pr-s">Apostrophe · 2026</span></a></li></ul>
+    </div>
+  </section>
 
-<section id="investors"><div class="wrap">
- <div class="sh"><div class="kicker" data-i="k6">Investors</div><h2 data-i="h2f">Answers for investors</h2><p data-i="p2f">We are preparing a financing round. After signing an NDA you receive the investor deck, the data room and a call with management.</p></div>
- <div class="faq">
-  <details open><summary data-i="q1">Who owns the company?</summary><p data-i="a1">DefenceTech Systems GmbH, Berlin, HRB 286334 B. Managing director: Jens Queck. Sole shareholder: Yurii Lamdan. The change of ownership was cleared by the German Federal Ministry for Economic Affairs and Energy (BMWE) under § 58 AWV in October 2026.</p></details>
-  <details><summary data-i="q2">What exactly does the GmbH own?</summary><p data-i="a2">The software and product rights to Barracuda USV are to be held by the GmbH. The contracts with the development and manufacturing partners are in preparation; status and drafts are part of the data room.</p></details>
-  <details><summary data-i="q3">Where is Barracuda USV manufactured?</summary><p data-i="a3">In Ukraine, by our manufacturing partner in Mykolaiv. This is a strength: production is located close to the operators, so lessons from operations feed straight into the next production batch.</p></details>
-  <details><summary data-i="q4">Is the product combat-proven?</summary><p data-i="a4">Yes. Barracuda USVs are in service with Ukrainian units. Operations and results are documented by ArmyInform, the news outlet of the Ukrainian Ministry of Defence, the state news agency Ukrinform and international defence media (see Combat record). Further confirmations and operational data are in the data room.</p></details>
-  <details><summary data-i="q5">What is the round and how will the funds be used?</summary><p data-i="a5">Amount, financing instrument and terms are shared with qualified investors in the investor materials. The funds go into three areas: securing the intellectual property in the GmbH, scaling production and building sales to European navies, coast guards and public agencies.</p></details>
-  <details><summary data-i="q6">Which regulatory requirements apply?</summary><p data-i="a6">Acquisitions of shares in German defence-related companies may be subject to investment screening under the German Foreign Trade and Payments Act and Ordinance (AWG/AWV). Exports are subject to export control law. Both are reflected in the transaction structure.</p></details>
-  <details><summary data-i="q7">How do I get the materials?</summary><p data-i="a7">Send us a short message with your fund or company and investment focus. We will reply with the NDA and the materials.</p></details>
- </div>
-</div></section>
+  <section class="sec inv" id="investoren" aria-labelledby="inv-h">
+    <div class="wrap">
+      <div class="sec-head"><h2 id="inv-h">From first contact to the data room</h2><p>We are preparing a financing round. The path for qualified investors:</p></div>
+      <ol class="route">
+        <li><span class="wp" aria-hidden="true"></span><strong>Inquiry</strong><span>Your fund or company and investment focus.</span></li><li><span class="wp" aria-hidden="true"></span><strong>Confidentiality</strong><span>You receive the non-disclosure agreement.</span></li><li><span class="wp" aria-hidden="true"></span><strong>Materials</strong><span>Investor deck, data room, operational data.</span></li><li><span class="wp" aria-hidden="true"></span><strong>Meeting</strong><span>With management in Berlin.</span></li>
+      </ol>
+      <p class="route-time">Reply usually within two business days</p>
+      <div class="faq"><h3>Questions</h3><details><summary>What exactly does the GmbH hold?</summary><p>The GmbH holds the exclusive marketing rights to Barracuda USV. The transfer of the software and product rights to the GmbH is planned; status and draft agreements are part of the data room.</p></details><details><summary>What is the round and how will the funds be used?</summary><p>Amount, instrument and terms are shared with qualified investors in the materials. The funds go into three areas: securing the intellectual property in the GmbH, scaling production and building sales to European navies, coast guards and public agencies.</p></details><details><summary>Where is Barracuda USV built?</summary><p>In Ukraine, by our manufacturing partner in Mykolaiv. Production sits close to the operators, so lessons from operations feed straight into the next batch.</p></details><details><summary>Is the product proven in operation?</summary><p>Yes. Barracuda USVs are in service with Ukrainian units. Operations and results are documented by ArmyInform, the news outlet of the Ukrainian Ministry of Defence, the state news agency Ukrinform and international defence media. Further confirmations are in the data room.</p></details><details><summary>Which regulations apply?</summary><p>Acquiring shares in German defence-related companies may be subject to investment screening under the Foreign Trade and Payments Act and Ordinance (AWG/AWV); clearance for the previous change of ownership has been granted. Exports are subject to export control law. Both are reflected in the transaction structure.</p></details><details><summary>Why do you not name people?</summary><p>For security reasons we name team and partners only under confidentiality. The statutory details of the management are in the legal notice.</p></details></div>
+    </div>
+  </section>
 
-<section id="contact"><div class="wrap">
- <div class="cta">
-  <div><div class="kicker" data-i="k7">Contact</div><h2 data-i="h2g">Invest in proven capability.</h2><p data-i="p2g">Request the investor materials – we reply personally, usually within two business days.</p><a class="btn p" href="mailto:office@defencetech-systems.de?subject=Investor%20inquiry%20%E2%80%93%20DefenceTech" data-i="cta3">Request investor materials</a></div>
-  <div class="addr"><b>DefenceTech Systems GmbH</b><br>Pariser Platz 6 a · 10117 Berlin<br><span class="mono">office@defencetech-systems.de</span><br><span class="mono">+49 30 300 149 3060</span><br><span data-i="reg">Amtsgericht Charlottenburg · HRB 286334 B</span><br><a href="impressum.html" data-i="imp">Legal notice</a> · <a href="datenschutz.html" data-i="dsg">Privacy</a></div>
- </div>
- <p class="note" data-i="disc">This website is for information purposes only and does not constitute an offer to sell or a solicitation to buy securities or other investments. Forward-looking statements are based on current planning and may change. Images and video: Barracuda USV in operational use, Ukraine (footage of Ukrainian units).</p>
-</div></section>
+  <section class="sec ct" id="kontakt" aria-labelledby="ct-h">
+    <div class="wrap ct-grid">
+      <div>
+        <h2 id="ct-h">Request materials</h2>
+        <p class="intro">A short message is enough. We reply personally and send you the non-disclosure agreement.</p>
+        <div class="direct">
+          <h3>Direct contact</h3>
+          <p><a href="mailto:office@defencetech-systems.de">office@defencetech-systems.de</a><br><a href="tel:+49303001493060">+49 30 300 149 3060</a><br>Pariser Platz 6 a · 10117 Berlin · Germany</p>
+        </div>
+      </div>
+      <form class="inq full" id="f2" novalidate data-subject="Investor inquiry – {org}" data-body="Fund/company: {org}
+Name: {name}
+Investor type: {type}
+Email: {email}
+
+{msg}" data-err-org="Please enter your fund or company." data-err-email="Please enter a valid email address, e.g. name@fund.com." data-copied="Copied">
+      <div class="fld"><label for="f2-org">Fund or company</label><input id="f2-org" name="org" autocomplete="organization" required aria-describedby="f2-org-err"><p class="err" id="f2-org-err" aria-live="polite"></p></div>
+      <div class="fld"><label for="f2-email">Email</label><input id="f2-email" name="email" type="email" autocomplete="email" required aria-describedby="f2-email-err"><p class="err" id="f2-email-err" aria-live="polite"></p></div>
+      <div class="fld"><label for="f2-name">Your name</label><input id="f2-name" name="name" autocomplete="name"></div>
+      <div class="fld"><label for="f2-type">Investor type</label><select id="f2-type" name="type"><option value="">Please select</option><option>Venture capital / defence fund</option><option>Family office</option><option>Strategic investor</option><option>Other</option></select></div>
+      <div class="fld wide"><label for="f2-msg">Message (optional)</label><textarea id="f2-msg" name="msg" rows="4"></textarea></div>
+      <button class="btn" type="submit">Request materials</button>
+      <div class="sent" role="status" hidden><p><strong>Your email app is opening with the prepared request.</strong> Please send the message from there. If nothing opens, write directly to <a href="mailto:office@defencetech-systems.de">office@defencetech-systems.de</a>.</p><button type="button" class="copy">Copy address</button></div>
+    </form>
+    </div>
+  </section>
 </main>
 
-<footer><div class="wrap"><span>© 2026 DefenceTech Systems GmbH · HRB 286334 B · Amtsgericht Charlottenburg</span><span><a href="impressum.html" data-i="imp">Legal notice</a> · <a href="datenschutz.html" data-i="dsg">Privacy</a> · <a href="#" onclick="try{UC_UI.showSecondLayer()}catch(e){};return false" data-i="cks">Cookie settings</a></span></div></footer>
-
-<script>
-const MEDIA=[
- ["https://armyinform.com.ua/2026/07/15/spershu-nary-potim-fpv-morpihy-pokazaly-yak-barakuda-nyshhyt-ukryttya-voroga/","ArmyInform","15.07.2026",1,"mx1"],
- ["https://armyinform.com.ua/2025/12/24/barracuda-znyshhyla-rosijskyj-choven-z-kulemetom-chergova-uspishna-akcziya-na-dnipri/","ArmyInform","24.12.2025",1,"mx2"],
- ["https://www.ukrinform.net/rubric-ato/4108568-barracuda-usv-combining-human-expertise-with-artificial-intelligence.html","Ukrinform","03.04.2026",1,"mx3"],
- ["https://youtu.be/XPSDAyNdhxw","40th Marine Brigade · YouTube","2026",1,"mx4"],
- ["https://www.kyivpost.com/post/80680","Kyiv Post","07/2026",0,"mx5"],
- ["https://united24media.com/war-in-ukraine/russia-hunted-the-barracudas-with-lancets-ukrainian-fpv-drones-rose-from-the-water-20900","UNITED24 Media","2026",0,"mx6"],
- ["https://www.twz.com/sea/ukraine-now-using-drone-boats-to-attack-russian-riverine-targets","The War Zone","26.12.2025",0,"mx7"],
- ["https://en.defence-ua.com/analysis/inside_ukraines_barracuda_fleet_9_sea_drones_packing_fpvs_rockets_1_ton_warheads-16228.html","Defense Express","22.10.2025",0,"mx8"],
- ["https://maritime-executive.com/article/video-ukraine-s-usv-barracuda-damages-russian-patrol-boat-in-river-attack","Maritime Executive","12/2025",0,"mx9"],
- ["https://youtu.be/TvoGbFJ_qjw","BILD · YouTube","2026",0,"mx10"],
- ["https://most.ks.ua/en/news/url/hizhaki-na-vodi-morski-bezpilotniki-barakuda-nischat-voroga-na-hersonschini/","MOST (Kherson)","2026",0,"mx11"],
- ["https://apostrophe.ua/society/accidents/ukrajinski-morpikhi-vdarili-po-rosijanakh-fpv-dronami-z-bezekipazhnikh-kateriv-jak-projshla-operatsija-.html","Apostrophe","2026",0,"mx12"]
-];
-const T={
-en:{nav1:"Why Barracuda",nav2:"Platform",nav3:"Technology",nav4:"Company",nav5:"Evidence",nav6:"Investors",navcta:"Investor access",
-eye:"Maritime autonomy · Berlin",
-h1:"Combat-proven uncrewed surface vessels. <em>Built to scale for Europe.</em>",
-lead:"DefenceTech Systems GmbH is the German rights holder of the Barracuda USV programme – a modular, low-cost maritime drone platform in operational use with Ukrainian forces. Manufactured in Ukraine, structured in Germany.",
-cta1:"Request investor materials",cta2:"See the evidence",
-s1:"First documented operational use by Ukrainian units (ArmyInform)",s2:"Official demonstration by the Ukrainian Navy",s3:"Change of ownership cleared by BMWE under § 58 AWV, October 2026",s4:"NCAGE code · registered in SAM.gov",
-k1:"Investment case",h2a:"Why Barracuda USV",
-p2a:"Navies and coast guards need mass, not just tonnage. Distributed fleets of low-cost uncrewed vessels protect rivers, coastlines and ports at a fraction of the cost of conventional platforms.",
-w1h:"Proven in operation",w1p:"Used by Ukrainian units on the Dnipro and in the Black Sea region since 2025 – documented by official Ukrainian sources and international defence media.",
-w2h:"Cost asymmetry",w2p:"Welded HDPE hulls and modular payloads keep unit costs low – a platform that can be fielded in numbers and replaced quickly.",
-w3h:"German structure",w3p:"German GmbH as rights holder and investment vehicle. Ownership cleared under § 58 AWV, NATO manufacturer code CNMK0.",
-w4h:"One software layer for every hull",w4p:"Ground control, navigation and mission software from a single stack – trained in more than 100,000 simulated operating hours and shared across all four hull sizes.",
-cap1:"Barracuda USV · field use, Ukraine",
-k2:"Barracuda USV",h2b:"One modular platform, many missions",
-f1h:"HDPE thermoplastic hull",f1p:"Welded, coated, robust and easy to repair – no fibreglass. Suited to inland and coastal waters and designed for series production.",
-f2h:"Modular payloads",f2p:"Reconnaissance, survey, demining support, logistics and military configurations, including drone-carrier variants.",
-f3h:"Built for contested environments",f3p:"Designed to operate when satellite navigation is jammed or spoofed, with redundant communication links and relay capability.",
-f4h:"Drone carrier capability",f4p:"Surface vessels that launch FPV and reconnaissance drones and relay their signals – documented by Ukrainian marines in 2026.",
-k2b:"Hull family",h2b2:"Four hull sizes, one architecture",
-p2b2:"The same software, controls and payload interfaces scale across four hull lengths. Fleet composition can be adapted to the mission without redesigning a hull.",
-h45:"Light multi-role craft",d45:"Fast and shallow-draught – for reconnaissance, resupply of forward positions and casualty evacuation.",
-h6:"Recon & drone carrier",d6:"Integrated launch bay for 4–6 FPV or reconnaissance drones.",
-h75:"Endurance carrier",d75:"Two compartments for 8–12 drones or cargo – built for extended patrols.",
-h10:"Command vessel with sonar",d10:"Leads the fleet formation, carries 16–24 drones and is equipped with sonar for survey and mine detection.",
-fleetnote:"Vessel family as per programme planning · technical data in the data room",
-k3:"Technology",h2c:"The software layer",
-p2c:"An AI-supported command and control system that keeps working under heavy jamming – the operator defines the mission and stays in control at all times.",
-t1h:"Unified ground station",t1p:"One terminal and one interface for surface vessels, aerial drones and relay units, with encrypted links.",
-t2h:"Navigation without GNSS",t2p:"Dead reckoning with inertial sensors (IMU) and camera-based map matching – even when GPS is jammed or spoofed.",
-t3h:"Mission management in plain language",t3p:"Operators query status, telemetry and mission parameters through a conversational interface; after a loss of link, the system automatically reports on the outage period.",
-t4h:"Shared situational picture",t4p:"Every sensor in the fleet contributes to one common operational picture.",
-k3b:"Method",h2c2:"From the field into the product",p2c2:"Development cycles measured in weeks, not years – driven by operational feedback.",
-m1h:"Field data",m1p:"Requirements and data come directly from the units using the system.",
-m2h:"Simulation",m2p:"Training and testing in simulation based on real operating parameters.",
-m3h:"Iterative testing",m3p:"Continuous validation in controlled field tests.",
-m4h:"Operational use",m4p:"Deployment with performance monitoring and fast adaptation.",
-k3c:"Production",h2c3:"Production concept",p2c3:"Partner production in Mykolaiv, Ukraine – close to users, designed for automation and scale.",
-r1h:"CNC cutting",r1p:"HDPE sheets cut to size by automated CNC machining.",
-r2h:"Robotic welding",r2p:"Hull components aligned and welded by robotic systems for consistent structural quality.",
-r3h:"Additive manufacturing",r3p:"Drone frames, fins and small structural parts 3D-printed on site, in parallel with hull production.",
-r4h:"Integration & acceptance",r4p:"Skilled staff install wiring harnesses and payloads and carry out final acceptance.",
-k4:"Company",h2d:"Clear, investable structure",
-p2d:"A German GmbH holds the rights and contracts; specialised partners deliver manufacturing and software.",
-sv1:"Investors",sv2:"Berlin · rights holder, contracts, export, investor relations",sv3:"Manufacturing partner",sv4:"Mykolaiv, Ukraine · hull, integration, testing",sv5:"Software partner",sv6:"Estonia · navigation, AI, communications",sv7:"Equity",sv8:"Licences / development and production contracts",
-c1h:"Rights",c1p:"The software and product rights to Barracuda USV are being transferred to the GmbH; contracts with the partners are in preparation.",
-c2h:"Governance",c2p:"Managing director: Jens Queck. Sole shareholder: Yurii Lamdan. Change of ownership cleared by BMWE under § 58 AWV, October 2026.",
-c3h:"Registrations",c3p:"Commercial register HRB 286334 B (Local Court of Charlottenburg), NCAGE CNMK0, active registration in SAM.gov.",
-k5:"Evidence",h2e:"Documented, not just claimed",
-p2e:"Operational use of Barracuda USVs is reported by official Ukrainian sources and international media. Selected sources:",
-off:"Official",press:"Media",
-mx1:"Ukrainian marines demonstrate a multi-stage Barracuda attack",mx2:"Barracuda destroys a Russian boat on the Dnipro",mx3:"Barracuda USV: combining human expertise with AI",mx4:"Barracuda completes its mission under enemy fire",mx5:"Barracuda USVs survive Lancet attack and launch FPV drones",mx6:"After the Lancet hunt: FPV drones launched from the water",mx7:"Drone boats used against Russian riverine targets",mx8:"Inside the Barracuda fleet: variants and payloads",mx9:"Barracuda damages a Russian patrol boat",mx10:"BILD situation room: Ukraine's naval drones",mx11:"Barracuda maritime drones in the Kherson region",mx12:"Marines strike with FPV drones launched from uncrewed boats",
-k6:"Investors",h2f:"Answers for investors",p2f:"We are preparing a financing round. Investor materials and the data room are available after signing an NDA.",
-q1:"Who owns the company?",a1:"DefenceTech Systems GmbH, Berlin, HRB 286334 B. Managing director: Jens Queck. Sole shareholder: Yurii Lamdan. The change of ownership was cleared by the German Federal Ministry for Economic Affairs and Energy (BMWE) under § 58 AWV in October 2026.",
-q2:"What exactly does the GmbH own?",a2:"The software and product rights to Barracuda USV are to be held by the GmbH. The contracts with the development and manufacturing partners are in preparation; status and drafts are part of the data room.",
-q3:"Where is Barracuda USV manufactured?",a3:"In Ukraine, by our manufacturing partner in Mykolaiv. Production close to the operators is part of the product's strength.",
-q4:"Is the product combat-proven?",a4:"Operational use of Barracuda USVs by Ukrainian units is documented in official Ukrainian sources and international media (see Evidence). Further confirmations and operational data are provided in the data room.",
-q5:"What is the round and how will the funds be used?",a5:"Amount, instrument and terms are disclosed to qualified investors in the investor materials. Funds are intended for securing the IP, scaling production and building sales to European customers.",
-q6:"Which regulatory requirements apply?",a6:"Acquisitions of shares in German defence-related companies may be subject to investment screening under the German Foreign Trade and Payments Act and Ordinance (AWG/AWV). Exports are subject to export control law. Both are reflected in the transaction structure.",
-q7:"How do I get the materials?",a7:"Send us a short message with your fund or company and investment focus. We will reply with the NDA and the materials.",
-k7:"Contact",h2g:"Let's talk.",p2g:"For investor inquiries, partnerships and information requests.",cta3:"Request investor materials",
-reg:"Amtsgericht Charlottenburg · HRB 286334 B",
-disc:"This website is for information purposes only and does not constitute an offer to sell or a solicitation to buy securities or other investments. Forward-looking statements are based on current planning and may change. Images: Barracuda USV in field use, Ukraine.",
-imp:"Legal notice",dsg:"Privacy"},
-
-de:{nav1:"Warum Barracuda",nav2:"Plattform",nav3:"Technologie",nav4:"Unternehmen",nav5:"Belege",nav6:"Investoren",navcta:"Investorenzugang",
-eye:"Maritime Autonomie · Berlin",
-h1:"Kampferprobte unbemannte Überwasserdrohnen. <em>Skalierbar für Europa.</em>",
-lead:"Die DefenceTech Systems GmbH ist die deutsche Rechteinhaberin des Barracuda-USV-Programms – einer modularen, kostengünstigen maritimen Drohnenplattform im Einsatz bei ukrainischen Streitkräften. Gefertigt in der Ukraine, strukturiert in Deutschland.",
-cta1:"Investorenunterlagen anfordern",cta2:"Belege ansehen",
-s1:"Erster dokumentierter Einsatz durch ukrainische Einheiten (ArmyInform)",s2:"Offizielle Vorführung durch die ukrainische Marine",s3:"Investitionsprüfung durch das BMWE freigegeben, Oktober 2026",s4:"NCAGE-Code · registriert in SAM.gov",
-k1:"Investment Case",h2a:"Warum Barracuda USV",
-p2a:"Marinen und Küstenwachen brauchen Masse, nicht nur Tonnage. Verteilte Flotten kostengünstiger unbemannter Boote schützen Flüsse, Küsten und Häfen zu einem Bruchteil der Kosten konventioneller Plattformen.",
-w1h:"Im Einsatz erprobt",w1p:"Seit 2025 bei ukrainischen Einheiten am Dnipro und im Schwarzmeerraum im Einsatz – dokumentiert durch offizielle ukrainische Quellen und internationale Fachmedien.",
-w2h:"Kostenasymmetrie",w2p:"Geschweißte HDPE-Rümpfe und modulare Nutzlasten halten die Stückkosten niedrig – eine Plattform, die in Stückzahl eingesetzt und schnell ersetzt werden kann.",
-w3h:"Deutsche Struktur",w3p:"Deutsche GmbH als Rechteinhaberin und Investitionsvehikel. Gesellschafterwechsel nach § 58 AWV freigegeben, NATO-Herstellerkennzeichen CNMK0.",
-w4h:"Eine Software für alle Bootsgrößen",w4p:"Bodenstation, Navigation und Missionsführung aus einer Hand – trainiert in über 100.000 simulierten Betriebsstunden und für alle vier Bootsgrößen einheitlich.",
-cap1:"Barracuda USV · Feldeinsatz, Ukraine",
-k2:"Barracuda USV",h2b:"Eine modulare Plattform für viele Aufträge",
-f1h:"Rumpf aus HDPE (Thermoplast)",f1p:"Geschweißt und beschichtet, robust und einfach zu reparieren – kein GFK. Geeignet für Binnen- und Küstengewässer und ausgelegt auf Serienfertigung.",
-f2h:"Modulare Nutzlasten",f2p:"Für Aufklärung, Vermessung, Unterstützung der Kampfmittelräumung, Logistik und militärische Aufgaben – einschließlich Varianten als Drohnenträger.",
-f3h:"Ausgelegt für elektronische Störung",f3p:"Einsatzfähig auch bei gestörter oder manipulierter Satellitennavigation (Jamming, Spoofing) – mit redundanten Kommunikationswegen und Relaisfunktion.",
-f4h:"Drohnenträger",f4p:"Überwasserfahrzeuge, die FPV- und Aufklärungsdrohnen starten und deren Funkverbindung weiterleiten – 2026 durch die ukrainische Marineinfanterie dokumentiert.",
-k2b:"Rumpffamilie",h2b2:"Vier Bootsgrößen – eine Systemarchitektur",
-p2b2:"Software, Steuerung und Nutzlastschnittstelle sind bei allen vier Bootslängen identisch. So lässt sich die Flotte für jeden Einsatz zusammenstellen, ohne ein Boot neu zu konstruieren.",
-h45:"Leichtes Mehrzweckboot",d45:"Schnell und mit geringem Tiefgang – für Aufklärung, Versorgung vorgeschobener Stellungen und Verwundetentransport.",
-h6:"Aufklärung und Drohnenträger",d6:"Mit integriertem Startschacht für 4–6 FPV- oder Aufklärungsdrohnen.",
-h75:"Träger für lange Einsätze",d75:"Zwei Abteile für 8–12 Drohnen oder Fracht – ausgelegt für längere Patrouillen.",
-h10:"Führungsboot mit Sonar",d10:"Führt den Flottenverband, trägt 16–24 Drohnen und ist mit Sonar für Vermessung und Minensuche ausgestattet.",
-fleetnote:"Bootsfamilie gemäß Programmplanung · technische Daten im Datenraum",
-k3:"Technologie",h2c:"Software und Führungssystem",
-p2c:"Ein KI-gestütztes Führungssystem, das auch bei starken elektronischen Störungen weiterarbeitet – der Bediener legt den Auftrag fest und behält jederzeit die Kontrolle.",
-t1h:"Einheitliche Bodenstation",t1p:"Ein Terminal und eine Bedienoberfläche für Überwasserfahrzeuge, Luftdrohnen und Relaisstationen – mit verschlüsselten Datenverbindungen.",
-t2h:"Navigation ohne GNSS",t2p:"Koppelnavigation mit Inertialsensoren (IMU) und kamerabasiertem Kartenabgleich – auch bei gestörtem oder manipuliertem GPS.",
-t3h:"Missionsführung im Dialog",t3p:"Bediener fragen Status, Telemetrie und Auftragsparameter über eine Dialogoberfläche ab; nach einem Verbindungsabbruch erstellt das System automatisch einen Bericht über diesen Zeitraum.",
-t4h:"Gemeinsames Lagebild",t4p:"Die Sensordaten aller Fahrzeuge fließen in ein gemeinsames Lagebild ein.",
-k3b:"Methode",h2c2:"Aus dem Einsatz in die Entwicklung",p2c2:"Entwicklungszyklen von Wochen statt Jahren – gesteuert durch Rückmeldungen aus dem Einsatz.",
-m1h:"Felddaten",m1p:"Anforderungen und Daten kommen direkt von den Einheiten, die das System nutzen.",
-m2h:"Simulation",m2p:"Training und Tests in der Simulation auf Basis realer Einsatzparameter.",
-m3h:"Erprobung",m3p:"Laufende Erprobung in kontrollierten Feldversuchen.",
-m4h:"Einsatz",m4p:"Einsatz mit laufender Leistungsauswertung und kurzfristigen Anpassungen.",
-k3c:"Fertigung",h2c3:"Fertigungskonzept",p2c3:"Fertigung beim Partnerunternehmen in Mykolajiw, Ukraine – nah an den Nutzern, ausgelegt auf Automatisierung und Skalierung.",
-r1h:"CNC-Zuschnitt",r1p:"HDPE-Platten werden automatisiert per CNC zugeschnitten.",
-r2h:"Robotergestütztes Schweißen",r2p:"Rumpfteile werden von Robotersystemen ausgerichtet und verschweißt – für gleichbleibende Strukturqualität.",
-r3h:"Additive Fertigung",r3p:"Drohnenrahmen, Finnen und kleine Strukturteile entstehen parallel zur Rumpffertigung im 3D-Druck vor Ort.",
-r4h:"Integration und Abnahme",r4p:"Fachkräfte montieren Kabelbäume und Nutzlasten und führen die Endabnahme durch.",
-k4:"Unternehmen",h2d:"Klare Struktur für Investoren",
-p2d:"Eine deutsche GmbH hält Rechte und Verträge; spezialisierte Partner liefern Fertigung und Software.",
-sv1:"Investoren",sv2:"Berlin · Rechteinhaberin, Verträge, Export, Investor Relations",sv3:"Fertigungspartner",sv4:"Mykolajiw, Ukraine · Rumpf, Integration, Tests",sv5:"Softwarepartner",sv6:"Estland · Navigation, KI, Kommunikation",sv7:"Eigenkapital",sv8:"Lizenzen / Entwicklungs- und Fertigungsverträge",
-c1h:"Rechte",c1p:"Die Software- und Produktrechte an Barracuda USV werden auf die GmbH übertragen; die Verträge mit den Partnern sind in Vorbereitung.",
-c2h:"Gesellschaft",c2p:"Geschäftsführer: Jens Queck. Alleingesellschafter: Yurii Lamdan. Der Gesellschafterwechsel wurde im Oktober 2026 vom BMWE nach § 58 AWV freigegeben.",
-c3h:"Registrierungen",c3p:"Handelsregister HRB 286334 B (Amtsgericht Charlottenburg), NCAGE CNMK0, aktive Registrierung in SAM.gov.",
-k5:"Belege",h2e:"Dokumentiert, nicht nur behauptet",
-p2e:"Über den Einsatz von Barracuda-USVs berichten offizielle ukrainische Quellen und internationale Medien. Ausgewählte Quellen:",
-off:"Offiziell",press:"Medien",
-mx1:"Ukrainische Marineinfanterie zeigt einen mehrstufigen Barracuda-Angriff",mx2:"Barracuda zerstört ein russisches Boot am Dnipro",mx3:"Barracuda USV: menschliche Erfahrung trifft KI",mx4:"Barracuda erfüllt Auftrag unter feindlichem Beschuss",mx5:"Barracuda-USVs überstehen Lancet-Angriff und starten FPV-Drohnen",mx6:"Nach Lancet-Angriffen: FPV-Drohnen starten vom Wasser aus",mx7:"Drohnenboote gegen russische Ziele an Flüssen",mx8:"Die Barracuda-Flotte: Varianten und Nutzlasten",mx9:"Barracuda beschädigt ein russisches Patrouillenboot",mx10:"BILD-Lagezentrum: die Seedrohnen der Ukraine",mx11:"Barracuda-Seedrohnen in der Region Cherson",mx12:"Marineinfanterie greift mit FPV-Drohnen von unbemannten Booten an",
-k6:"Investoren",h2f:"Antworten für Investoren",p2f:"Wir bereiten eine Finanzierungsrunde vor. Investorenunterlagen und Datenraum stellen wir nach Unterzeichnung einer Vertraulichkeitsvereinbarung bereit.",
-q1:"Wem gehört die Gesellschaft?",a1:"DefenceTech Systems GmbH, Berlin, HRB 286334 B. Geschäftsführer: Jens Queck. Alleingesellschafter: Yurii Lamdan. Der Gesellschafterwechsel wurde im Oktober 2026 vom Bundesministerium für Wirtschaft und Energie (BMWE) nach § 58 AWV freigegeben.",
-q2:"Was genau hält die GmbH?",a2:"Die Software- und Produktrechte an Barracuda USV sollen bei der GmbH liegen. Die Verträge mit den Entwicklungs- und Fertigungspartnern sind in Vorbereitung; Stand und Entwürfe sind Teil des Datenraums.",
-q3:"Wo wird Barracuda USV gefertigt?",a3:"In der Ukraine, bei unserem Fertigungspartner in Mykolajiw. Die Fertigung nah an den Anwendern ist Teil der Stärke des Produkts.",
-q4:"Ist das Produkt kampferprobt?",a4:"Der Einsatz von Barracuda-USVs durch ukrainische Einheiten ist in offiziellen ukrainischen Quellen und internationalen Medien dokumentiert (siehe Belege). Weitere Bestätigungen und Einsatzdaten erhalten Sie im Datenraum.",
-q5:"Um welche Runde geht es, wofür werden die Mittel verwendet?",a5:"Betrag, Instrument und Konditionen nennen wir qualifizierten Investoren in den Investorenunterlagen. Die Mittel sind für die Sicherung der IP, die Skalierung der Fertigung und den Vertrieb an europäische Kunden vorgesehen.",
-q6:"Welche regulatorischen Vorgaben sind zu beachten?",a6:"Der Erwerb von Anteilen an deutschen Unternehmen mit Verteidigungsbezug kann der Investitionsprüfung nach dem Außenwirtschaftsgesetz und der Außenwirtschaftsverordnung (AWG/AWV) unterliegen. Ausfuhren unterliegen dem Exportkontrollrecht. Beides wird in der Transaktionsstruktur berücksichtigt.",
-q7:"Wie erhalte ich die Unterlagen?",a7:"Senden Sie uns eine kurze Nachricht mit Fonds bzw. Unternehmen und Investitionsschwerpunkt. Sie erhalten die Vertraulichkeitsvereinbarung und die Unterlagen.",
-k7:"Kontakt",h2g:"Sprechen wir.",p2g:"Für Investorenanfragen, Partnerschaften und Informationsanfragen.",cta3:"Investorenunterlagen anfordern",
-reg:"Amtsgericht Charlottenburg · HRB 286334 B",
-disc:"Diese Website dient ausschließlich der Information und stellt weder ein Angebot zum Verkauf noch eine Aufforderung zum Kauf von Wertpapieren oder sonstigen Anlagen dar. Zukunftsbezogene Aussagen beruhen auf der aktuellen Planung und können sich ändern. Bilder: Barracuda USV im Feldeinsatz, Ukraine.",
-imp:"Impressum",dsg:"Datenschutz"},
-
-uk:{nav1:"Чому Barracuda",nav2:"Платформа",nav3:"Технології",nav4:"Компанія",nav5:"Підтвердження",nav6:"Інвесторам",navcta:"Доступ для інвесторів",
-eye:"Морська автономія · Берлін",
-h1:"Безекіпажні катери з бойовим досвідом. <em>Масштабовані для Європи.</em>",
-lead:"DefenceTech Systems GmbH – німецький власник прав програми Barracuda USV: модульної, недорогої морської дронової платформи, яку застосовують українські сили. Виготовлено в Україні, структуровано в Німеччині.",
-cta1:"Запросити матеріали для інвесторів",cta2:"Переглянути підтвердження",
-s1:"Перше задокументоване застосування українськими підрозділами (АрміяInform)",s2:"Офіційна демонстрація ВМС ЗСУ",s3:"Інвестиційну перевірку погоджено BMWE, жовтень 2026",s4:"Код NCAGE · реєстрація в SAM.gov",
-k1:"Інвестиційна пропозиція",h2a:"Чому Barracuda USV",
-p2a:"Флотам і береговій охороні потрібна кількість, а не лише тоннаж. Розподілені флоти недорогих безекіпажних катерів захищають річки, узбережжя та порти за частку вартості традиційних платформ.",
-w1h:"Перевірено в бою",w1p:"З 2025 року застосовується українськими підрозділами на Дніпрі та в Причорномор'ї – задокументовано офіційними українськими джерелами та міжнародними профільними медіа.",
-w2h:"Асиметрія вартості",w2p:"Зварні корпуси з HDPE і модульне навантаження тримають собівартість низькою – платформа, яку можна застосовувати масово й швидко замінювати.",
-w3h:"Німецька структура",w3p:"Німецька GmbH як власник прав та інвестиційний інструмент. Зміну власника погоджено за § 58 AWV, код виробника NATO CNMK0.",
-w4h:"Єдине ПЗ для всіх розмірів катерів",w4p:"Наземна станція керування, навігація та ПЗ для виконання завдань з одного джерела – навчені на понад 100 000 годинах симуляції та єдині для всіх чотирьох розмірів катерів.",
-cap1:"Barracuda USV · польове застосування, Україна",
-k2:"Barracuda USV",h2b:"Одна модульна платформа – багато завдань",
-f1h:"Корпус із термопласту HDPE",f1p:"Зварний, з покриттям, міцний і ремонтопридатний – без склопластику. Придатний для річок і прибережних вод, розрахований на серійне виробництво.",
-f2h:"Модульне корисне навантаження",f2p:"Розвідка, обстеження, підтримка розмінування, логістика та військові конфігурації, зокрема варіанти носія дронів.",
-f3h:"Для умов РЕБ",f3p:"Розраховано на роботу при придушенні чи підміні супутникової навігації, з резервованими каналами зв'язку та функцією ретранслятора.",
-f4h:"Носій дронів",f4p:"Катери, що запускають FPV- та розвідувальні дрони й ретранслюють їхній сигнал – задокументовано морською піхотою у 2026 році.",
-k2b:"Сімейство корпусів",h2b2:"Чотири розміри – одна архітектура",
-p2b2:"Те саме ПЗ, система керування та інтерфейс корисного навантаження використовуються на всіх чотирьох довжинах корпусу. Склад угруповання можна адаптувати до завдання без переконструювання корпусу.",
-h45:"Легкий багатоцільовий катер",d45:"Швидкий, з малою осадкою – для розвідки, постачання передових позицій та евакуації поранених.",
-h6:"Розвідка та носій дронів",d6:"Вбудований відсік на 4–6 FPV- або розвідувальних дронів.",
-h75:"Носій для тривалих завдань",d75:"Два відсіки для 8–12 дронів або вантажу – для тривалого патрулювання.",
-h10:"Командний катер із гідролокатором",d10:"Керує угрупованням, несе 16–24 дрони та оснащений гідролокатором для обстеження й пошуку мін.",
-fleetnote:"Сімейство катерів відповідно до плану програми · технічні дані – у data room",
-k3:"Технології",h2c:"ПЗ та система керування",
-p2c:"Система керування з підтримкою ШІ, що працює навіть в умовах потужної РЕБ, – оператор визначає завдання й постійно зберігає контроль.",
-t1h:"Єдина наземна станція",t1p:"Один термінал і один інтерфейс для катерів, повітряних дронів і ретрансляторів, із шифрованими каналами.",
-t2h:"Навігація без GNSS",t2p:"Числення шляху за інерціальними датчиками (IMU) та звіряння з картою за допомогою камери – навіть при придушенні чи підміні GPS.",
-t3h:"Керування місією звичайною мовою",t3p:"Оператори переглядають стан, телеметрію та параметри місії через діалоговий інтерфейс; автоматичний звіт після втрати зв'язку.",
-t4h:"Спільна картина обстановки",t4p:"Дані всіх сенсорів угруповання формують єдину картину обстановки.",
-k3b:"Метод",h2c2:"Від застосування – до продукту",p2c2:"Цикли розробки в тижнях, а не роках – завдяки зворотному зв'язку з фронту.",
-m1h:"Польові дані",m1p:"Вимоги та дані надходять безпосередньо від підрозділів-користувачів.",
-m2h:"Симуляція",m2p:"Навчання й тестування в симуляції на основі реальних параметрів.",
-m3h:"Випробування",m3p:"Постійна перевірка в контрольованих польових випробуваннях.",
-m4h:"Застосування",m4p:"Застосування з моніторингом ефективності та швидкою адаптацією.",
-k3c:"Виробництво",h2c3:"Концепція виробництва",p2c3:"Партнерське виробництво в Миколаєві – поруч із користувачами, з розрахунком на автоматизацію та масштаб.",
-r1h:"Різання на ЧПК",r1p:"Листи HDPE автоматично розкроюються на верстатах ЧПК.",
-r2h:"Роботизоване зварювання",r2p:"Елементи корпусу вирівнюються та зварюються роботизованими системами для стабільної якості.",
-r3h:"Адитивне виробництво",r3p:"Рами дронів, стабілізатори та дрібні деталі друкуються на 3D-принтерах на місці паралельно з корпусами.",
-r4h:"Інтеграція та приймання",r4p:"Фахівці монтують джгути проводки та навантаження і проводять фінальне приймання.",
-k4:"Компанія",h2d:"Чітка структура для інвестицій",
-p2d:"Німецька GmbH володіє правами та договорами; спеціалізовані партнери забезпечують виробництво та ПЗ.",
-sv1:"Інвестори",sv2:"Берлін · власник прав, договори, експорт, відносини з інвесторами",sv3:"Виробничий партнер",sv4:"Миколаїв, Україна · корпус, інтеграція, випробування",sv5:"Партнер з ПЗ",sv6:"Естонія · навігація, ШІ, зв'язок",sv7:"Капітал",sv8:"Ліцензії / договори на розробку та виробництво",
-c1h:"Права",c1p:"Права на ПЗ та продукт Barracuda USV передаються GmbH; договори з партнерами готуються.",
-c2h:"Управління",c2p:"Керуючий директор: Jens Queck. Єдиний учасник: Yurii Lamdan. Зміну власника погоджено BMWE за § 58 AWV, жовтень 2026.",
-c3h:"Реєстрації",c3p:"Торговий реєстр HRB 286334 B (дільничний суд Шарлоттенбург), NCAGE CNMK0, активна реєстрація в SAM.gov.",
-k5:"Підтвердження",h2e:"Задокументовано, а не лише заявлено",
-p2e:"Про застосування Barracuda USV повідомляють офіційні українські джерела та міжнародні медіа. Вибрані джерела:",
-off:"Офіційно",press:"Медіа",
-mx1:"Морпіхи показали багатоетапну атаку Barracuda",mx2:"Barracuda знищила російський човен на Дніпрі",mx3:"Barracuda USV: людський досвід і ШІ",mx4:"Barracuda виконує завдання під ворожим вогнем",mx5:"Barracuda пережили атаку «Ланцетів» і запустили FPV-дрони",mx6:"Після атак «Ланцетів»: FPV-дрони злітають з води",mx7:"Дрони-човни проти російських цілей на річках",mx8:"Флот Barracuda: варіанти та навантаження",mx9:"Barracuda пошкодила російський патрульний катер",mx10:"BILD: морські дрони України",mx11:"Морські дрони Barracuda на Херсонщині",mx12:"Морпіхи атакують FPV-дронами з безекіпажних катерів",
-k6:"Інвесторам",h2f:"Відповіді для інвесторів",p2f:"Ми готуємо раунд фінансування. Матеріали та доступ до data room – після підписання NDA.",
-q1:"Кому належить компанія?",a1:"DefenceTech Systems GmbH, Берлін, HRB 286334 B. Керуючий директор: Jens Queck. Єдиний учасник: Yurii Lamdan. Зміну власника в жовтні 2026 року погодило Федеральне міністерство економіки та енергетики Німеччини (BMWE) за § 58 AWV.",
-q2:"Що саме належить GmbH?",a2:"Права на ПЗ та продукт Barracuda USV мають належати GmbH. Договори з партнерами з розробки та виробництва готуються; статус і проєкти – у data room.",
-q3:"Де виробляється Barracuda USV?",a3:"В Україні, нашим виробничим партнером у Миколаєві. Виробництво поруч із користувачами – частина сили продукту.",
-q4:"Чи має продукт бойовий досвід?",a4:"Застосування Barracuda USV українськими підрозділами задокументовано в офіційних українських джерелах і міжнародних медіа (див. «Підтвердження»). Додаткові підтвердження та дані – у data room.",
-q5:"Що це за раунд і на що підуть кошти?",a5:"Суму, інструмент та умови ми повідомляємо кваліфікованим інвесторам у матеріалах. Кошти призначені для закріплення IP, масштабування виробництва та продажів європейським замовникам.",
-q6:"Які регуляторні вимоги діють?",a6:"Придбання часток у німецьких компаніях оборонного профілю може підлягати інвестиційній перевірці за німецьким Законом і Положенням про зовнішньоекономічну діяльність (AWG/AWV). Експорт регулюється законодавством про експортний контроль. Обидва аспекти враховано у структурі угоди.",
-q7:"Як отримати матеріали?",a7:"Надішліть коротке повідомлення з назвою фонду чи компанії та фокусом інвестицій. Ми надішлемо NDA та матеріали.",
-k7:"Контакти",h2g:"Поговорімо.",p2g:"Для запитів інвесторів, партнерств та інформаційних запитів.",cta3:"Запросити матеріали",
-reg:"Amtsgericht Charlottenburg · HRB 286334 B",
-disc:"Цей вебсайт має виключно інформаційний характер і не є пропозицією продажу чи закликом до купівлі цінних паперів або інших інвестицій. Прогнозні твердження ґрунтуються на поточному плануванні й можуть змінюватися. Зображення: Barracuda USV у польовому застосуванні, Україна.",
-imp:"Імпресум",dsg:"Захист даних"}
-};
-const ADD={
-en:{navcap:"Capabilities",ch1:"In service since 2025",ch2:"Change of ownership cleared under § 58 AWV",hudtag:"● FIELD USE · UA",
-l1:"Operational",l2:"Navy",l3:"FDI screening",l4:"Sources",s5:"Official and media sources documenting operational use",
-kcap:"Capabilities",h2cap:"Operational capabilities",p2cap:"Water-based and airborne autonomous systems from one platform family – developed with the units that use them.",
-cA:"Forward operations",cA1:"Support for explosive ordnance disposal",cA2:"Reconnaissance and target tracking",cA3:"Autonomous operation without a data link",cA4:"Combined surface and air operations",
-cB:"Maritime autonomous systems",cB1:"Uncrewed surface vessels (USV) in four sizes",cB2:"Drone launch from the water",cB3:"Communications relay for aerial drones",cB4:"Remotely operated and autonomous underwater vehicles (planned)",
-cC:"Flexible production",cC1:"Welded HDPE hulls, CNC-cut",cC2:"On-demand 3D printing of components",cC3:"Frame and structural manufacturing",cC4:"Custom robotic engineering",
-civ:"Civil and humanitarian applications",civ1:"Humanitarian demining and clearance of waterways",civ2:"Survey and inspection with integrated aerial drones",civ3:"Hydrographic survey of ports, rivers and fairways",civ4:"Inspection of critical infrastructure: bridges, dams, quays, offshore wind, cables and pipelines",civ5:"Port and site security for authorities and critical-infrastructure operators",civ6:"Border and coastal surveillance for coast guards and police",civ7:"Environmental monitoring: water quality, oil spills, water levels",civ8:"Search-and-rescue support and flood reconnaissance",
-m4h:"Operational deployment"},
-de:{navcap:"Fähigkeiten",ch1:"Im Einsatz seit 2025",ch2:"Gesellschafterwechsel nach § 58 AWV freigegeben",hudtag:"● FELDEINSATZ · UA",
-l1:"Einsatz",l2:"Marine",l3:"Investitionsprüfung",l4:"Quellen",s5:"Offizielle und Medienquellen belegen den Einsatz",
-kcap:"Fähigkeiten",h2cap:"Einsatzfähigkeiten",p2cap:"Autonome Systeme für Wasser und Luft aus einer Plattformfamilie – entwickelt gemeinsam mit den Einheiten, die sie einsetzen.",
-cA:"Einsatz an vorderster Linie",cA1:"Unterstützung der Kampfmittelbeseitigung",cA2:"Aufklärung und Zielverfolgung",cA3:"Autonomer Betrieb ohne Funkverbindung",cA4:"Kombinierter Einsatz auf dem Wasser und in der Luft",
-cB:"Autonome maritime Systeme",cB1:"Unbemannte Überwasserfahrzeuge (USV) in vier Größen",cB2:"Drohnenstart vom Wasser",cB3:"Funkrelais für Luftdrohnen",cB4:"Ferngelenkte und autonome Unterwasserfahrzeuge (in Planung)",
-cC:"Flexible Fertigung",cC1:"Geschweißte HDPE-Rümpfe aus CNC-Zuschnitt",cC2:"3D-Druck von Komponenten nach Bedarf",cC3:"Rahmen- und Strukturfertigung",cC4:"Kundenspezifische Robotikentwicklung",
-civ:"Zivile und humanitäre Einsatzfelder",civ1:"Humanitäre Entminung und Räumung von Wasserwegen",civ2:"Vermessung und Inspektion mit integrierten Luftdrohnen",civ3:"Hydrografische Vermessung von Häfen, Flüssen und Fahrrinnen",civ4:"Inspektion kritischer Infrastruktur: Brücken, Staudämme, Kaianlagen, Offshore-Wind, Kabel und Pipelines",civ5:"Hafen- und Objektschutz für Behörden und Betreiber kritischer Infrastruktur",civ6:"Grenz- und Küstenüberwachung für Küstenwachen und Polizei",civ7:"Umweltmonitoring: Wasserqualität, Ölverschmutzungen, Pegelstände",civ8:"Unterstützung von Such- und Rettungseinsätzen, Lageerkundung bei Hochwasser",
-m4h:"Einsatz"},
-uk:{navcap:"Можливості",ch1:"У застосуванні з 2025",ch2:"Зміну власника погоджено за § 58 AWV",hudtag:"● ПОЛЬОВЕ ЗАСТОСУВАННЯ · UA",
-l1:"Застосування",l2:"ВМС",l3:"Інвестперевірка",l4:"Джерела",s5:"Офіційні та медійні джерела підтверджують застосування",
-kcap:"Можливості",h2cap:"Бойові можливості",p2cap:"Водні та повітряні автономні системи з одного сімейства платформ – розроблені разом із підрозділами, що їх застосовують.",
-cA:"Дії на передовій",cA1:"Підтримка знешкодження вибухонебезпечних предметів",cA2:"Розвідка та супровід цілей",cA3:"Автономна робота без сигналу",cA4:"Комбіноване застосування на воді та в повітрі",
-cB:"Морські автономні системи",cB1:"Безекіпажні катери (USV) чотирьох розмірів",cB2:"Запуск дронів з води",cB3:"Ретрансляція сигналу для повітряних дронів",cB4:"Дистанційно керовані та автономні підводні апарати (у планах)",
-cC:"Гнучке виробництво",cC1:"Зварні корпуси з HDPE, розкрій на ЧПК",cC2:"3D-друк компонентів на вимогу",cC3:"Виготовлення рам і конструкцій",cC4:"Розробка робототехніки під замовлення",
-civ:"Цивільні та гуманітарні застосування",civ1:"Гуманітарне розмінування та очищення водних шляхів",civ2:"Обстеження та інспекція з інтегрованими повітряними дронами",civ3:"Гідрографічне обстеження портів, річок і фарватерів",civ4:"Інспекція критичної інфраструктури: мости, греблі, причали, офшорні вітрові станції, кабелі й трубопроводи",civ5:"Охорона портів і об'єктів для державних органів та операторів критичної інфраструктури",civ6:"Моніторинг кордонів і узбережжя для берегової охорони та поліції",civ7:"Екологічний моніторинг: якість води, нафтові розливи, рівень води",civ8:"Підтримка пошуково-рятувальних операцій і розвідка під час повеней",
-m4h:"Застосування"}
-};
-for(const l in ADD)Object.assign(T[l],ADD[l]);
-const REC=[
- ["08/2025","https://armyinform.com.ua/2025/08/23/morskyj-hyzhak-iz-shi-speczpryznachenczi-pokazaly-kater-yakyj-sami-zbuduvaly-dlya-vijny/","ArmyInform · 23.08.2025","r1","var(--blue)"],
- ["12/2025","https://armyinform.com.ua/2025/12/24/barracuda-znyshhyla-rosijskyj-choven-z-kulemetom-chergova-uspishna-akcziya-na-dnipri/","ArmyInform · 24.12.2025","r2","var(--teal)"],
- ["12/2025","https://maritime-executive.com/article/video-ukraine-s-usv-barracuda-damages-russian-patrol-boat-in-river-attack","Maritime Executive","r3","var(--teal)"],
- ["04/2026","https://www.ukrinform.net/rubric-ato/4108568-barracuda-usv-combining-human-expertise-with-artificial-intelligence.html","Ukrinform · 03.04.2026","r4","var(--blue)"],
- ["07/2026","https://armyinform.com.ua/2026/07/15/spershu-nary-potim-fpv-morpihy-pokazaly-yak-barakuda-nyshhyt-ukryttya-voroga/","ArmyInform · 15.07.2026","r5","var(--amber)"],
- ["07/2026","https://www.kyivpost.com/post/80680","Kyiv Post · 07/2026","r6","var(--amber)"]
-];
-const OVR={
-en:{cks:"Cookie settings",g1:"Barracuda USV heading out on a mission",g2:"Communications and relay mast",g3:"View from an FPV drone launched from Barracuda",g4:"Barracuda USV on river operations",disc:"This website is for information purposes only and does not constitute an offer to sell or a solicitation to buy securities or other investments. Forward-looking statements are based on current planning and may change. Images and video: Barracuda USV in operational use, Ukraine (footage of Ukrainian units).",navrec:"Combat record",nav1:"Investment case",
-eye:"Combat-proven uncrewed maritime systems · Berlin",
-h1:"Proven in combat. Modular by design. <em>Ready to scale for Europe.</em>",
-lead:"Barracuda USV is a modular uncrewed surface vessel in operational use with Ukrainian forces – with documented successes against Russian boats and positions. DefenceTech Systems GmbH in Berlin holds the rights to the programme and is your point of contact for investment. Manufacturing takes place in Ukraine.",
-cta2:"View the combat record",
-ch1:"In active service since 2025",ch2:"Change of ownership cleared under § 58 AWV",
-l1:"Combat use",s1:"First documented operational use by Ukrainian units",s2:"Official demonstration by the Ukrainian Navy",l3:"FDI screening",s3:"Change of ownership cleared by Germany's Federal Ministry for Economic Affairs and Energy (BMWE), October 2026",s5:"Public sources document operational use and results",
-krec:"Combat record",h2rec:"Proven in combat",
-p2rec:"Barracuda is not a prototype. It is in service with Ukrainian marines and coastal defence units, and its results are on the public record. Every milestone below links to its source.",
-r1:"Introduced into service by a Ukrainian coastal defence brigade",r2:"Russian boat with machine-gun crew destroyed on the Dnipro",r3:"Russian patrol boat damaged in a river attack",r4:"State news agency reports on AI-assisted field operations",r5:"First official demonstration by the Ukrainian Navy: multi-stage attack with strike, rocket and drone-carrier modules",r6:"Survives a Lancet attack and launches FPV strikes from the water in the Kherson region",
-recnote:"Further operational confirmations are available to investors in the data room.",
-k1:"Investment case",h2a:"Why invest in Barracuda USV",
-p2a:"Modern naval warfare is decided by numbers, speed and cost. Barracuda delivers all three – and the Berlin GmbH gives European investors direct access to a combat-proven platform.",
-w1h:"Combat-proven, not a prototype",w1p:"In active service with Ukrainian marines and coastal defence since 2025, with documented successes against Russian boats and positions.",
-w2h:"Low unit cost, high impact",w2p:"Welded HDPE hulls and modular payloads keep unit costs low. Navies can field Barracuda in numbers and replace losses quickly.",
-w3h:"Clear structure under German law",w3p:"You invest in a Berlin-based GmbH that holds the rights. The change of ownership has been cleared under § 58 AWV; the company holds NATO manufacturer code (NCAGE) CNMK0 and is registered in SAM.gov.",
-w4h:"One software layer for every hull",w4p:"Ground control, navigation and mission software from a single stack – trained in more than 100,000 simulated operating hours and shared across all four hull sizes.",
-k5:"Media",nav5:"Media",h2e:"International coverage",p2e:"Ukrainian official sources and international media report regularly on Barracuda. A selection:",
-h2f:"Answers for investors",p2f:"We are preparing a financing round. After signing an NDA you receive the investor deck, the data room and a call with management.",
-a3:"In Ukraine, by our manufacturing partner in Mykolaiv. This is a strength: production is located close to the operators, so lessons from operations feed straight into the next production batch.",
-a4:"Yes. Barracuda USVs are in service with Ukrainian units. Operations and results are documented by ArmyInform, the news outlet of the Ukrainian Ministry of Defence, the state news agency Ukrinform and international defence media (see Combat record). Further confirmations and operational data are in the data room.",
-a5:"Amount, financing instrument and terms are shared with qualified investors in the investor materials. The funds go into three areas: securing the intellectual property in the GmbH, scaling production and building sales to European navies, coast guards and public agencies.",
-h2g:"Invest in proven capability.",p2g:"Request the investor materials – we reply personally, usually within two business days."},
-
-de:{cks:"Cookie-Einstellungen",g1:"Barracuda USV beim Auslaufen zum Einsatz",g2:"Kommunikations- und Relaismast",g3:"Blick einer von Barracuda gestarteten FPV-Drohne",g4:"Barracuda USV im Flusseinsatz",disc:"Diese Website dient ausschließlich der Information und stellt weder ein Angebot zum Verkauf noch eine Aufforderung zum Kauf von Wertpapieren oder sonstigen Anlagen dar. Zukunftsbezogene Aussagen beruhen auf der aktuellen Planung und können sich ändern. Bilder und Video: Barracuda USV im Einsatz, Ukraine (Aufnahmen ukrainischer Einheiten).",navrec:"Einsatzbilanz",nav1:"Investment Case",
-eye:"Einsatzerprobte unbemannte Seesysteme · Berlin",
-h1:"Im Gefecht erprobt. Modular aufgebaut. <em>Bereit für Europa.</em>",
-lead:"Barracuda USV ist ein modulares unbemanntes Überwasserfahrzeug, das ukrainische Streitkräfte im Einsatz nutzen – mit dokumentierten Erfolgen gegen russische Boote und Stellungen. Die DefenceTech Systems GmbH in Berlin hält die Rechte an dem Programm und ist Ihr Ansprechpartner für eine Beteiligung. Gefertigt wird in der Ukraine.",
-cta2:"Einsatzbilanz ansehen",
-ch1:"Im aktiven Einsatz seit 2025",ch2:"Gesellschafterwechsel nach § 58 AWV freigegeben",
-l1:"Kampfeinsatz",s1:"Erster dokumentierter Einsatz durch ukrainische Einheiten",s2:"Offizielle Vorführung durch die ukrainische Marine",l3:"Investitionsprüfung",s3:"Gesellschafterwechsel vom BMWE freigegeben, Oktober 2026",s5:"Öffentliche Quellen dokumentieren Einsatz und Ergebnisse",
-krec:"Einsatzbilanz",h2rec:"Im Gefecht bewährt",
-p2rec:"Barracuda ist kein Prototyp. Das Boot ist bei der ukrainischen Marineinfanterie und der Küstenverteidigung im Einsatz – die Ergebnisse sind öffentlich dokumentiert. Jeder Meilenstein ist mit seiner Quelle verlinkt.",
-r1:"Indienststellung bei einer ukrainischen Brigade der Küstenverteidigung",r2:"Russisches Boot mit MG-Besatzung am Dnipro zerstört",r3:"Russisches Patrouillenboot bei Angriff auf dem Fluss beschädigt",r4:"Staatliche Nachrichtenagentur berichtet über KI-gestützte Feldeinsätze",r5:"Erste offizielle Vorführung der ukrainischen Marine: mehrstufiger Angriff mit Wirk-, Raketen- und Drohnenträgermodul",r6:"Übersteht einen Lancet-Angriff und setzt in der Region Cherson FPV-Drohnen vom Wasser aus ein",
-recnote:"Weitere Einsatzbestätigungen erhalten Investoren im Datenraum.",
-k1:"Investment Case",h2a:"Was für Barracuda USV spricht",
-p2a:"In der modernen Seekriegführung entscheiden Stückzahl, Tempo und Kosten. Barracuda überzeugt in allen drei Punkten – und die Berliner GmbH bietet europäischen Investoren direkten Zugang zu einer im Einsatz erprobten Plattform.",
-w1h:"Im Einsatz erprobt – kein Prototyp",w1p:"Seit 2025 bei der ukrainischen Marineinfanterie und der Küstenverteidigung im Einsatz, mit dokumentierten Erfolgen gegen russische Boote und Stellungen.",
-w2h:"Niedrige Stückkosten, hohe Wirkung",w2p:"Geschweißte HDPE-Rümpfe und modulare Nutzlasten halten die Stückkosten niedrig. Seestreitkräfte können Barracuda in großer Zahl einsetzen und Verluste schnell ersetzen.",
-w3h:"Klare Struktur nach deutschem Recht",w3p:"Sie investieren in eine Berliner GmbH, die die Rechte hält. Der Gesellschafterwechsel ist nach § 58 AWV freigegeben; die Gesellschaft führt das NATO-Herstellerkennzeichen (NCAGE) CNMK0 und ist in SAM.gov registriert.",
-w4h:"Eine Software für alle Bootsgrößen",w4p:"Bodenstation, Navigation und Missionsführung aus einer Hand – trainiert in über 100.000 simulierten Betriebsstunden und für alle vier Bootsgrößen einheitlich.",
-k5:"Medien",nav5:"Medien",h2e:"Internationale Berichterstattung",p2e:"Offizielle ukrainische Quellen und internationale Medien berichten regelmäßig über Barracuda. Eine Auswahl:",
-h2f:"Antworten für Investoren",p2f:"Wir bereiten eine Finanzierungsrunde vor. Nach Unterzeichnung einer Vertraulichkeitsvereinbarung erhalten Sie Investorenpräsentation, Datenraum und ein Gespräch mit der Geschäftsführung.",
-a3:"In der Ukraine, bei unserem Fertigungspartner in Mykolajiw. Das ist eine Stärke: Die Fertigung befindet sich in unmittelbarer Nähe der Nutzer, Erkenntnisse aus dem Einsatz fließen direkt in die nächste Baureihe ein.",
-a4:"Ja. Barracuda-USVs sind bei ukrainischen Einheiten im Einsatz. Einsätze und Ergebnisse sind dokumentiert durch ArmyInform, das Nachrichtenportal des ukrainischen Verteidigungsministeriums, die staatliche Nachrichtenagentur Ukrinform und internationale Fachmedien (siehe Einsatzbilanz). Weitere Bestätigungen und Einsatzdaten enthält der Datenraum.",
-a5:"Betrag, Finanzierungsinstrument und Konditionen erhalten qualifizierte Investoren mit den Investorenunterlagen. Die Mittel fließen in drei Bereiche: Sicherung des geistigen Eigentums in der GmbH, Ausbau der Fertigung und Vertrieb an europäische Seestreitkräfte, Küstenwachen und Behörden.",
-h2g:"Investieren Sie in eine erprobte Plattform.",p2g:"Fordern Sie die Investorenunterlagen an – wir antworten persönlich, in der Regel innerhalb von zwei Werktagen."},
-
-uk:{cks:"Налаштування cookie",g1:"Barracuda USV виходить на завдання",g2:"Щогла зв'язку та ретрансляції",g3:"Вигляд з FPV-дрона, запущеного з Barracuda",g4:"Barracuda USV на річці",disc:"Цей вебсайт має виключно інформаційний характер і не є пропозицією продажу чи закликом до купівлі цінних паперів або інших інвестицій. Прогнозні твердження ґрунтуються на поточному плануванні й можуть змінюватися. Фото та відео: Barracuda USV у застосуванні, Україна (кадри українських підрозділів).",navrec:"Бойовий досвід",nav1:"Інвестиційна пропозиція",
-eye:"Безекіпажні морські системи з бойовим досвідом · Берлін",
-h1:"Перевірено в бою. Модульна конструкція. <em>Готово до Європи.</em>",
-lead:"Barracuda USV – модульний безекіпажний катер, який застосовують Сили оборони України, із задокументованими успіхами проти російських човнів і позицій. DefenceTech Systems GmbH у Берліні володіє правами на програму і є вашим партнером для інвестицій. Виробництво – в Україні.",
-cta2:"Переглянути бойовий досвід",
-ch1:"В активному застосуванні з 2025",ch2:"Зміну власника погоджено за § 58 AWV",
-l1:"Бойове застосування",s1:"Перше задокументоване застосування українськими підрозділами",s2:"Офіційна демонстрація ВМС ЗСУ",l3:"Інвестперевірка",s3:"Зміну власника погодило Федеральне міністерство економіки та енергетики Німеччини (BMWE), жовтень 2026",s5:"Відкриті джерела документують застосування та результати",
-krec:"Бойовий досвід",h2rec:"Перевірено в бою",
-p2rec:"Barracuda – не прототип. Катер в активному застосуванні морської піхоти та берегової оборони України, а його результати публічно задокументовані. Кожна подія має посилання на джерело.",
-r1:"Початок застосування бригадою берегової оборони",r2:"Знищено російський човен із кулеметним розрахунком на Дніпрі",r3:"Пошкоджено російський патрульний катер під час атаки на річці",r4:"Державне агентство розповідає про польове застосування з підтримкою ШІ",r5:"Перша офіційна демонстрація ВМС ЗСУ: багатоетапна атака з ударним і ракетним модулями та модулем-носієм дронів",r6:"Пережила атаку «Ланцета» й завдала FPV-ударів з води на Херсонщині",
-recnote:"Додаткові підтвердження застосування інвестори отримують у data room.",
-k1:"Інвестиційна пропозиція",h2a:"Чому варто інвестувати в Barracuda USV",
-p2a:"У сучасній війні на морі вирішальними є кількість, швидкість і вартість. Barracuda відповідає всім трьом вимогам, а берлінська GmbH відкриває європейським інвесторам прямий доступ до перевіреної в бою платформи.",
-w1h:"Бойовий досвід, а не прототип",w1p:"З 2025 року в активному застосуванні морської піхоти та берегової оборони України, із задокументованими успіхами проти російських човнів і позицій.",
-w2h:"Низька вартість, високий ефект",w2p:"Зварні корпуси з HDPE і модульне корисне навантаження забезпечують низьку собівартість. ВМС можуть застосовувати Barracuda масово й швидко поповнювати втрати.",
-w3h:"Прозора німецька структура",w3p:"Ви інвестуєте в берлінську GmbH, якій належать права. Зміну власника погоджено за § 58 AWV; компанія має код виробника НАТО (NCAGE) CNMK0 і зареєстрована в SAM.gov.",
-w4h:"Єдине ПЗ для всіх розмірів катерів",w4p:"Наземна станція керування, навігація та ПЗ для виконання завдань з одного джерела – навчені на понад 100 000 годинах симуляції та єдині для всіх чотирьох розмірів катерів.",
-k5:"Медіа",nav5:"Медіа",h2e:"Міжнародне висвітлення",p2e:"Офіційні українські джерела та міжнародні медіа регулярно пишуть про Barracuda. Добірка:",
-h2f:"Відповіді для інвесторів",p2f:"Ми готуємо раунд фінансування. Після підписання NDA ви отримаєте презентацію для інвесторів, доступ до data room і зустріч із керівництвом.",
-a3:"В Україні, нашим виробничим партнером у Миколаєві. Це перевага: виробництво поруч із користувачами, тож досвід із фронту одразу йде в наступну партію.",
-a4:"Так. Barracuda USV застосовують українські підрозділи. Застосування та результати документують АрміяInform – інформаційне агентство Міністерства оборони України, державне інформаційне агентство Укрінформ і міжнародні профільні видання (див. «Бойовий досвід»). Додаткові підтвердження та дані – у data room.",
-a5:"Суму, інструмент фінансування та умови кваліфіковані інвестори отримують разом із матеріалами. Кошти спрямовуються в три напрями: закріплення інтелектуальної власності за GmbH, масштабування виробництва та збут військово-морським силам європейських країн, береговій охороні й державним відомствам.",
-h2g:"Інвестуйте в перевірену платформу.",p2g:"Запросіть матеріали для інвесторів – ми відповідаємо особисто, зазвичай протягом двох робочих днів."}
-};
-for(const l in OVR)Object.assign(T[l],OVR[l]);
-function renderRec(){
- document.getElementById("rec").innerHTML=REC.map(r=>`<a class="ev" style="--k:${r[4]}" href="${r[1]}" target="_blank" rel="noopener"><span class="d">${r[0]}</span><span class="h">${T[L][r[3]]}</span><span class="src">${r[2]} ↗</span></a>`).join("");
-}
-
-let L="en";
-function renderMedia(){
- document.getElementById("media").innerHTML=MEDIA.map(m=>`<a class="m" href="${m[0]}" target="_blank" rel="noopener"><span class="t">${T[L][m[4]]}</span><span class="s"><span>${m[1]} · ${m[2]}</span><span class="badge ${m[3]?'off':''}">${m[3]?T[L].off:T[L].press}</span></span></a>`).join("");
-}
-function setLang(l){
- if(!T[l])l="en";L=l;document.documentElement.lang=l;
- document.querySelectorAll("[data-i]").forEach(e=>{const v=T[l][e.dataset.i];if(v!==undefined){if(e instanceof SVGElement)e.textContent=v;else e.innerHTML=v;}});
- document.querySelectorAll(".lang button").forEach(b=>b.classList.toggle("on",b.dataset.l===l));
- renderMedia();renderRec();try{localStorage.setItem("dt-lang",l)}catch(e){}
-}
-document.querySelectorAll(".lang button").forEach(b=>b.onclick=()=>setLang(b.dataset.l));
-let start="en";
-try{start=new URLSearchParams(location.search).get("lang")||localStorage.getItem("dt-lang")||((navigator.language||"").startsWith("de")?"de":(navigator.language||"").startsWith("uk")?"uk":"en")}catch(e){}
-setLang(location.pathname.startsWith("/de")?"de":location.pathname.startsWith("/ua")?"uk":start);
-</script>
+<footer class="foot">
+  <div class="wrap">
+    <p class="f-brand"><span class="b-name">DefenceTech</span> <span class="b-sub">Systems GmbH</span></p>
+    <p class="disc">This website is for information only and constitutes neither an offer to sell nor a solicitation to buy securities or other investments. Forward-looking statements are based on current planning and may change. Images and video: Barracuda USV in operation, Ukraine (footage of Ukrainian units).</p>
+    <p class="f-legal">© 2026 DefenceTech Systems GmbH · HRB 286334 B · Amtsgericht Charlottenburg</p>
+    <p class="f-links"><a href="impressum.html#en">Legal notice</a><a href="datenschutz.html#en">Privacy</a><a href="#" class="cookie-link">Cookie settings</a></p>
+  </div>
+</footer>
+<script src="js/site.js" defer></script>
 </body>
 </html>
