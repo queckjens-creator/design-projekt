@@ -114,7 +114,8 @@ strong { font-weight: 600; }
 .hero-in { position: relative; max-width: calc(var(--wrap) + 2 * var(--pad)); width: 100%; margin: 0 auto; padding: clamp(2rem, 5vh, 3.5rem) var(--pad) 5.5rem; display: grid; grid-template-columns: minmax(0, 36rem) minmax(0, 22rem); justify-content: space-between; align-items: start; gap: 2rem; pointer-events: none; }
 .hero-in > * { pointer-events: auto; }
 .cartouche { background: var(--white); border: 4px double var(--ink); padding: clamp(1.5rem, 3vw, 2.25rem) clamp(1.5rem, 3vw, 2.5rem); box-shadow: 0 10px 30px -18px rgba(15, 37, 51, .45); }
-.cartouche h1 { font-size: clamp(2.5rem, 4.6vw, 4.25rem); font-weight: 720; letter-spacing: -.03em; line-height: 1.02; }
+.cartouche h1 { font-size: clamp(2.5rem, 4.6vw, 4.25rem); font-weight: 720; letter-spacing: -.03em; line-height: 1.02; overflow-wrap: break-word; hyphens: auto; }
+:lang(uk) .cartouche h1 { font-size: clamp(2.2rem, 3.7vw, 3.5rem); }
 .cartouche h1 span { display: block; font-weight: 380; font-style: oblique 10deg; color: var(--water-name); letter-spacing: -.02em; }
 .cartouche .lead { margin-top: 1.25rem; font-size: 1.125rem; line-height: 1.55; color: var(--ink-2); max-width: 34em; }
 .cartouche .pub { margin-top: 1.25rem; padding-top: .9rem; border-top: 1px solid var(--rule); font-size: .875rem; color: var(--ink-2); letter-spacing: .01em; }
