@@ -51,6 +51,15 @@
     targets.forEach((t) => io.observe(t));
   }
 
+  // Schmale Bildschirme: Kartenausschnitt um die Vermerke, damit Daten lesbar bleiben
+  const svg = $('.chart-svg');
+  if (svg) {
+    const narrow = matchMedia('(max-width: 980px)');
+    const frame = () => svg.setAttribute('viewBox', narrow.matches ? '600 40 840 760' : '0 0 1600 900');
+    frame();
+    narrow.addEventListener('change', frame);
+  }
+
   // Kartenvermerk und Einsatzmeldung verknüpfen
   const light = (n, on) => {
     $$(`.mark[data-n="${n}"], .notice[data-n="${n}"]`).forEach((el) => el.classList.toggle('is-lit', on));

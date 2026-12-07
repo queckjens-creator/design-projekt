@@ -7,11 +7,11 @@ const fill = (s, o) => s.replace(/\{(\w+)\}/g, (_, k) => o[k] ?? '');
 const ph = (s, label) => s.replace(/\[([^\]]+)\]/g, (_, v) => `<span class="ph" title="${attr(label)}">[${esc(v)}]</span>`);
 
 // Kartenvermerke: Lage auf der schematischen Karte (viewBox 1600 × 900).
-const MARKS = { 1: [868, 236, 'r'], 2: [836, 452, 'r'], 3: [790, 640, 'r'], 4: [960, 676, 'r'], 5: [1130, 678, 'r'], 6: [1272, 682, 'd'] };
+const MARKS = { 1: [868, 236, 'r'], 2: [836, 452, 'r'], 3: [790, 640, 'r'], 4: [960, 676, 'r'], 5: [1130, 678, 'r'], 6: [1290, 682, 'd'] };
 
 const SOUNDINGS = [
-  [60, 700, '6'], [150, 690, '7'], [110, 760, '9'], [40, 820, '14'], [190, 840, '12'], 
-  [260, 640, '3'], [330, 655, '4'], [400, 640, '4'], [520, 640, '5'], [560, 690, '6'], [610, 660, '5'],
+  [60, 700, '6'], [150, 690, '7'], [110, 760, '9'], 
+  [560, 690, '6'], [610, 660, '5'],
   [300, 700, '5'], [470, 720, '3'], [640, 700, '4'], [690, 655, '3'], [850, 170, '3'],
   [1470, 682, '3'], [1400, 676, '2'], [810, 540, '4'], [240, 780, '8'],
 ];
@@ -54,7 +54,7 @@ function chart(t) {
     <g class="names">
       <text class="w riv" x="0" y="0" transform="translate(888 194) rotate(-82)">${esc(t.wRiver)}</text>
       <text class="w" x="300" y="634">${esc(t.wBay)}</text>
-      <text class="w big" x="30" y="900">${esc(t.wSea)}</text>
+      <text class="w big" x="24" y="858">${esc(t.wSea)}</text>
       <text class="l" x="1000" y="772">${esc(t.lRegion)}</text>
     </g>
     <g class="rose" transform="translate(1500 800)">
@@ -228,13 +228,13 @@ ${Object.values(LANGS).filter((v) => v !== L).map((v) => `<meta property="og:loc
       <p class="aside-note">${esc(t.recNote)}</p>
       <div class="field">
         <figure class="fv">
-          <video id="fv" src="img/hero.mp4" poster="img/hero-poster.jpg" muted loop playsinline preload="metadata" aria-describedby="fv-c"></video>
+          <video id="fv" width="820" height="400" src="img/hero.mp4" poster="img/hero-poster.jpg" muted loop playsinline preload="metadata" aria-describedby="fv-c"></video>
           <button class="vbtn" type="button" aria-pressed="false" data-play="${attr(t.vidPlay)}" data-pause="${attr(t.vidPause)}"><span class="vb-i" aria-hidden="true"></span><span class="vb-l">${esc(t.vidPause)}</span></button>
           <figcaption id="fv-c">${esc(t.c1)}</figcaption>
         </figure>
-        <figure><img src="img/usv-mast.jpg" alt="${attr(t.c2)}" loading="lazy" width="820" height="461"><figcaption>${esc(t.c2)}</figcaption></figure>
-        <figure><img src="img/fpv-sea.jpg" alt="${attr(t.c3)}" loading="lazy" width="820" height="461"><figcaption>${esc(t.c3)}</figcaption></figure>
-        <figure><img src="img/usv-side.jpg" alt="${attr(t.c4)}" loading="lazy" width="820" height="461"><figcaption>${esc(t.c4)}</figcaption></figure>
+        <figure><img src="img/usv-mast.jpg" alt="${attr(t.c2)}" loading="lazy" width="640" height="360"><figcaption>${esc(t.c2)}</figcaption></figure>
+        <figure><img src="img/fpv-sea.jpg" alt="${attr(t.c3)}" loading="lazy" width="820" height="300"><figcaption>${esc(t.c3)}</figcaption></figure>
+        <figure><img src="img/usv-side.jpg" alt="${attr(t.c4)}" loading="lazy" width="778" height="392"><figcaption>${esc(t.c4)}</figcaption></figure>
         <p class="field-note"><strong>${esc(t.fieldTitle)}.</strong> ${esc(t.fieldNote)}</p>
       </div>
     </div>

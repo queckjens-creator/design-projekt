@@ -45,7 +45,7 @@ export const T = {
     navCta: 'Unterlagen anfordern', menu: 'Menü', menuClose: 'Menü schließen', langLabel: 'Sprache',
 
     h1: 'Im Einsatz erprobt. <span>Jeder Einsatz belegt.</span>',
-    lead: 'Barracuda USV ist ein modulares unbemanntes Überwasserfahrzeug, seit 2025 bei ukrainischen Einheiten im Einsatz. Die DefenceTech Systems GmbH in Berlin vermarktet es exklusiv und bereitet eine Finanzierungsrunde für europäische Investoren vor.',
+    lead: 'Barracuda USV: seit 2025 bei ukrainischen Einheiten im Einsatz, exklusiv vermarktet aus Berlin.',
     publisher: 'DefenceTech Systems GmbH · Berlin · Stand 12/2026',
     toRecord: 'Die sechs Einsätze lesen',
     chartNote: 'Schematische Darstellung des Einsatzraums Unterer Dnipro, Region Cherson. Keine Positionsangaben, nicht zur Navigation. Die Nummern verweisen auf die belegten Einsätze.',
@@ -100,7 +100,7 @@ export const T = {
     placeholder: 'Platzhalter',
 
     platTitle: 'Eine Plattform, vier Rumpflängen',
-    platIntro: 'Software, Steuerung und Nutzlastschnittstelle sind bei allen vier Längen gleich. So wird die Flotte für jeden Auftrag zusammengestellt, nicht neu entwickelt.',
+    platIntro: 'Barracuda USV ist ein modulares unbemanntes Überwasserfahrzeug. Software, Steuerung und Nutzlastschnittstelle sind bei allen vier Längen gleich. So wird die Flotte für jeden Auftrag zusammengestellt, nicht neu entwickelt.',
     scaleLabel: 'Rumpflängen im gleichen Maßstab',
     h45: 'Leichtes Mehrzweckboot', d45: 'Schnell und mit geringem Tiefgang, für Aufklärung, Versorgung vorgeschobener Stellungen und Verwundetentransport.',
     h6: 'Aufklärung und Drohnenträger', d6: 'Mit integriertem Startschacht für 4–6 FPV- oder Aufklärungsdrohnen.',
@@ -188,7 +188,7 @@ export const T = {
     navCta: 'Request materials', menu: 'Menu', menuClose: 'Close menu', langLabel: 'Language',
 
     h1: 'Proven in operation. <span>Every mission on record.</span>',
-    lead: 'Barracuda USV is a modular uncrewed surface vessel, in service with Ukrainian units since 2025. DefenceTech Systems GmbH in Berlin markets it exclusively and is preparing a financing round for European investors.',
+    lead: 'Barracuda USV: in service with Ukrainian units since 2025, marketed exclusively from Berlin.',
     publisher: 'DefenceTech Systems GmbH · Berlin · As of 12/2026',
     toRecord: 'Read the six missions',
     chartNote: 'Schematic of the lower Dnipro operating area, Kherson region. No positions shown, not for navigation. Numbers refer to the documented missions.',
@@ -243,7 +243,7 @@ export const T = {
     placeholder: 'Placeholder',
 
     platTitle: 'One platform, four hull lengths',
-    platIntro: 'Software, controls and payload interface are the same on all four lengths, so the fleet is assembled for each mission, not re-engineered.',
+    platIntro: 'Barracuda USV is a modular uncrewed surface vessel. Software, controls and payload interface are the same on all four lengths, so the fleet is assembled for each mission, not re-engineered.',
     scaleLabel: 'Hull lengths at the same scale',
     h45: 'Light multi-role craft', d45: 'Fast and shallow-draught, for reconnaissance, resupply of forward positions and casualty evacuation.',
     h6: 'Recon and drone carrier', d6: 'Integrated launch bay for 4–6 FPV or reconnaissance drones.',
@@ -331,7 +331,7 @@ export const T = {
     navCta: 'Запросити матеріали', menu: 'Меню', menuClose: 'Закрити меню', langLabel: 'Мова',
 
     h1: 'Перевірено в бою. <span>Кожне застосування задокументовано.</span>',
-    lead: 'Barracuda USV – модульний безекіпажний катер, який з 2025 року застосовують українські підрозділи. DefenceTech Systems GmbH у Берліні має виключне право на збут і готує раунд фінансування для європейських інвесторів.',
+    lead: 'Barracuda USV: з 2025 року в українських підрозділах, ексклюзивний збут – з Берліна.',
     publisher: 'DefenceTech Systems GmbH · Берлін · станом на 12/2026',
     toRecord: 'Переглянути шість застосувань',
     chartNote: 'Схема району застосування: нижня течія Дніпра, Херсонщина. Без зазначення позицій, не для навігації. Номери відповідають задокументованим застосуванням.',
@@ -386,7 +386,7 @@ export const T = {
     placeholder: 'Заповнювач',
 
     platTitle: 'Одна платформа, чотири довжини корпусу',
-    platIntro: 'ПЗ, керування та інтерфейс навантаження однакові на всіх чотирьох довжинах, тож флот збирають під завдання, а не розробляють заново.',
+    platIntro: 'Barracuda USV – модульний безекіпажний катер. ПЗ, керування та інтерфейс навантаження однакові на всіх чотирьох довжинах, тож флот збирають під завдання, а не розробляють заново.',
     scaleLabel: 'Довжини корпусів в одному масштабі',
     h45: 'Легкий багатоцільовий катер', d45: 'Швидкий, з малою осадкою – для розвідки, постачання передових позицій та евакуації поранених.',
     h6: 'Розвідка та носій дронів', d6: 'Вбудований відсік на 4–6 FPV- або розвідувальних дронів.',
