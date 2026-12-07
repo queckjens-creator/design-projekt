@@ -1,0 +1,456 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-07T14:00:00Z",
+  "title": "Design System: DefenceTech Systems",
+  "extensions": {
+    "colorMeta": {
+      "mag": {
+        "role": "primary",
+        "displayName": "Magenta-Aufdruck",
+        "canonical": "#a3135f",
+        "tonalRamp": [
+          "#2f112a",
+          "#4e1138",
+          "#6d1246",
+          "#8c1354",
+          "#ba4e87",
+          "#d189af",
+          "#e3b8cf",
+          "#f4e3ec"
+        ]
+      },
+      "mag-dk": {
+        "role": "primary",
+        "displayName": "Tiefes Magenta",
+        "canonical": "#7f0e4a",
+        "tonalRamp": [
+          "#261024",
+          "#3e0f2e",
+          "#550f38",
+          "#6d0e42",
+          "#9f4a77",
+          "#bf86a4",
+          "#d9b7c9",
+          "#f0e2e9"
+        ]
+      },
+      "mag-tint": {
+        "role": "primary",
+        "displayName": "Magenta-Hauch",
+        "canonical": "#f7e4ee",
+        "tonalRamp": [
+          "#44454e",
+          "#746f78",
+          "#a39aa3",
+          "#d3c4ce",
+          "#f9ebf2",
+          "#fbf2f6",
+          "#fdf7fa",
+          "#fefcfd"
+        ]
+      },
+      "shoal": {
+        "role": "secondary",
+        "displayName": "Flachwasser",
+        "canonical": "#cfe5f2",
+        "tonalRamp": [
+          "#3a454e",
+          "#62707a",
+          "#899aa6",
+          "#b1c5d1",
+          "#dbecf5",
+          "#e7f2f8",
+          "#f1f7fb",
+          "#f9fcfd"
+        ]
+      },
+      "shoal-2": {
+        "role": "secondary",
+        "displayName": "Helles Flachwasser",
+        "canonical": "#e6f1f8",
+        "tonalRamp": [
+          "#404850",
+          "#6c757d",
+          "#98a2aa",
+          "#c5cfd6",
+          "#ecf4fa",
+          "#f2f8fc",
+          "#f8fbfd",
+          "#fcfdfe"
+        ]
+      },
+      "contour": {
+        "role": "secondary",
+        "displayName": "Tiefenlinie",
+        "canonical": "#6a98bb",
+        "tonalRamp": [
+          "#203241",
+          "#344d61",
+          "#486882",
+          "#5b84a3",
+          "#8fb2cc",
+          "#b4ccdd",
+          "#d2e0eb",
+          "#edf3f7"
+        ]
+      },
+      "water-name": {
+        "role": "secondary",
+        "displayName": "Wasserschrift",
+        "canonical": "#255f8a",
+        "tonalRamp": [
+          "#0f2434",
+          "#15344b",
+          "#1b4362",
+          "#215379",
+          "#5c87a7",
+          "#92afc4",
+          "#becfdc",
+          "#e5ecf1"
+        ]
+      },
+      "land": {
+        "role": "tertiary",
+        "displayName": "Land-Ocker",
+        "canonical": "#ecdca6",
+        "tonalRamp": [
+          "#41433c",
+          "#6f6c58",
+          "#9c9574",
+          "#cabd91",
+          "#f1e5bc",
+          "#f6eed2",
+          "#f9f4e4",
+          "#fdfbf4"
+        ]
+      },
+      "land-2": {
+        "role": "tertiary",
+        "displayName": "Helles Land",
+        "canonical": "#f4e9c6",
+        "tonalRamp": [
+          "#434644",
+          "#727266",
+          "#a19d89",
+          "#d1c8ac",
+          "#f7eed4",
+          "#faf4e2",
+          "#fcf8ee",
+          "#fefcf8"
+        ]
+      },
+      "land-ink": {
+        "role": "tertiary",
+        "displayName": "Landschrift",
+        "canonical": "#5a4a1c",
+        "tonalRamp": [
+          "#1c1e19",
+          "#2d2a1a",
+          "#3d361b",
+          "#4e411b",
+          "#837755",
+          "#aca48e",
+          "#cec9bb",
+          "#ebe9e4"
+        ]
+      },
+      "water": {
+        "role": "neutral",
+        "displayName": "Tiefwasser-Weiß",
+        "canonical": "#f8fafb",
+        "tonalRamp": [
+          "#444a51",
+          "#74797e",
+          "#a4a8ac",
+          "#d4d7d9",
+          "#fafbfc",
+          "#fcfcfd",
+          "#fdfefe",
+          "#fefeff"
+        ]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "Papierweiß",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#464c52",
+          "#777c80",
+          "#a9abae",
+          "#dadbdc",
+          "#ffffff",
+          "#ffffff",
+          "#ffffff",
+          "#ffffff"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Kartenschwarz",
+        "canonical": "#0f2533",
+        "tonalRamp": [
+          "#0a151f",
+          "#0b1924",
+          "#0d1e2a",
+          "#0e222f",
+          "#4b5c66",
+          "#879299",
+          "#b7bec2",
+          "#e2e5e7"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Kartengrau",
+        "canonical": "#3a5263",
+        "tonalRamp": [
+          "#14202b",
+          "#1e2e3a",
+          "#283b49",
+          "#324858",
+          "#6b7d8a",
+          "#9ca8b1",
+          "#c4cbd0",
+          "#e7eaec"
+        ]
+      },
+      "coast": {
+        "role": "neutral",
+        "displayName": "Küstenlinie",
+        "canonical": "#2c4555",
+        "tonalRamp": [
+          "#111d27",
+          "#182833",
+          "#1f3240",
+          "#273d4c",
+          "#617480",
+          "#96a2aa",
+          "#c0c7cc",
+          "#e6e9eb"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Peilungslinie",
+        "canonical": "#b8cad6",
+        "tonalRamp": [
+          "#343e48",
+          "#57646e",
+          "#7a8994",
+          "#9eaeba",
+          "#cad7e0",
+          "#dce4ea",
+          "#eaeff3",
+          "#f6f9fa"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Nur die H1 im Titelfeld; manuelle Trennung, kleinere UK-Stufe."
+      },
+      "display-water": {
+        "displayName": "Display Wasser",
+        "purpose": "Geneigte zweite H1-Zeile in Wasserschrift."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Abschnittsüberschriften H2."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "H3 und Feldtitel."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Einleitungen unter H1 und neben H2."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Fließtext; mobil 1rem."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Formularbeschriftungen, Statuslabels."
+      },
+      "figure": {
+        "displayName": "Figure",
+        "purpose": "Daten, Kennzahlen, Längen in tabellarischen Ziffern."
+      },
+      "note": {
+        "displayName": "Note",
+        "purpose": "Kartenanmerkungen und Bildunterschriften, geneigt."
+      }
+    },
+    "shadows": [
+      {
+        "name": "kartenauflage",
+        "value": "0 10px 30px -18px rgba(15, 37, 51, .45)",
+        "purpose": "Nur Titelfeld und Hinweisfeld über der Karte; unter 980px entfernt."
+      },
+      {
+        "name": "nummernring",
+        "value": "0 0 0 4px var(--mag-tint)",
+        "purpose": "Hof um Nachrichtennummern."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "Standardkurve für Zustandswechsel und Einblendungen."
+      },
+      {
+        "name": "mk-in",
+        "value": "opacity 0→1, .7s, Versatz 250ms + n × 170ms",
+        "purpose": "Vermerke erscheinen chronologisch; nur ohne reduzierte Bewegung."
+      },
+      {
+        "name": "contour-in",
+        "value": "opacity 0→1, 1.6s",
+        "purpose": "Tiefenlinien blenden beim Laden einmal ein."
+      },
+      {
+        "name": "nav-strich",
+        "value": "transform scaleX .35s",
+        "purpose": "Magenta-Strich unter Ankerlinks."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "mittel",
+        "value": "1180px"
+      },
+      {
+        "name": "schmal",
+        "value": "980px"
+      },
+      {
+        "name": "telefon",
+        "value": "640px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primärschaltfläche",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Die einzige Handlungsfarbe: Unterlagen anfordern.",
+      "html": "<button class=\"ds-btn\">Unterlagen anfordern</button>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;min-height:3rem;padding:.75rem 1.25rem;border:0;border-radius:2px;background:#a3135f;color:#fff;font-family:Geologica,system-ui,sans-serif;font-weight:600;font-size:1rem;cursor:pointer;transition:background-color .2s,transform .2s cubic-bezier(.16,1,.3,1)}.ds-btn:hover{background:#7f0e4a}.ds-btn:active{transform:translateY(1px)}.ds-btn:focus-visible{outline:2px solid #a3135f;outline-offset:3px}"
+    },
+    {
+      "name": "Konturschaltfläche",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Sekundäre Bedienung (Video-Pause, Menü).",
+      "html": "<button class=\"ds-btn-o\">Video anhalten</button>",
+      "css": ".ds-btn-o{display:inline-flex;align-items:center;min-height:2.75rem;padding:.4rem .8rem;font-family:Geologica,system-ui,sans-serif;font-size:.8125rem;font-weight:560;color:#0f2533;background:#fff;border:1px solid #0f2533;border-radius:2px;cursor:pointer}.ds-btn-o:hover{color:#a3135f;border-color:#a3135f}.ds-btn-o:focus-visible{outline:2px solid #a3135f;outline-offset:3px}"
+    },
+    {
+      "name": "Eingabefeld",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Formularfeld mit Label darüber.",
+      "html": "<label class=\"ds-fld\"><span>E-Mail</span><input class=\"ds-in\" type=\"email\"></label>",
+      "css": ".ds-fld{display:grid;gap:.3rem;font-family:Geologica,system-ui,sans-serif}.ds-fld span{font-size:.875rem;font-weight:540;color:#0f2533}.ds-in{font:inherit;font-size:1rem;color:#0f2533;background:#fff;border:1.5px solid #3a5263;border-radius:2px;padding:.7rem .8rem;min-height:3rem;caret-color:#a3135f;transition:border-color .2s}.ds-in:hover{border-color:#0f2533}.ds-in:focus-visible{outline:2px solid #a3135f;outline-offset:1px;border-color:#a3135f}.ds-in[aria-invalid=true]{border-color:#a3135f;background:#f7e4ee}"
+    },
+    {
+      "name": "Kopfzeile mit Rahmenleiste",
+      "kind": "nav",
+      "refersTo": "lang-switch-active",
+      "description": "Gradeinteilung, Wortmarke, Ankerlinks mit Magenta-Strich, Sprachwahl.",
+      "html": "<header class=\"ds-top\"><div class=\"ds-neat\"></div><div class=\"ds-bar\"><b class=\"ds-brand\">DefenceTech</b><nav class=\"ds-nav\"><a href=\"#\" aria-current=\"true\">Einsätze</a><a href=\"#\">Investment</a></nav><span class=\"ds-langs\"><a href=\"#\">EN</a><a href=\"#\" aria-current=\"page\">DE</a></span></div></header>",
+      "css": ".ds-top{background:#f8fafb;border-bottom:1px solid #b8cad6;font-family:Geologica,system-ui,sans-serif}.ds-neat{height:6px;background:repeating-linear-gradient(90deg,#0f2533 0 48px,#fff 48px 96px);border-bottom:1px solid #0f2533}.ds-bar{height:64px;display:flex;align-items:center;gap:2rem;padding:0 1.5rem}.ds-brand{font-weight:720;font-size:1.15rem;letter-spacing:-.02em;color:#0f2533}.ds-nav{display:flex;gap:1.5rem;margin-left:auto}.ds-nav a{position:relative;padding:.5rem 0;font-size:.9375rem;font-weight:450;color:#0f2533;text-decoration:none}.ds-nav a::after{content:'';position:absolute;left:0;right:0;bottom:.2rem;height:2px;background:#a3135f;transform:scaleX(0);transform-origin:left;transition:transform .35s cubic-bezier(.16,1,.3,1)}.ds-nav a:hover::after,.ds-nav a[aria-current=true]::after{transform:scaleX(1)}.ds-nav a[aria-current=true]{color:#a3135f}.ds-langs{display:flex;border:1px solid #b8cad6;border-radius:2px}.ds-langs a{min-width:2.75rem;min-height:2.75rem;display:grid;place-items:center;font-size:.8125rem;font-weight:560;color:#3a5263;text-decoration:none}.ds-langs a[aria-current]{background:#0f2533;color:#fff}"
+    },
+    {
+      "name": "Titelfeld",
+      "kind": "card",
+      "refersTo": "cartouche",
+      "description": "Doppelt gerahmtes Titelfeld auf der Karte.",
+      "html": "<div class=\"ds-cart\"><h1>Im Einsatz erprobt. <span>Jeder Einsatz belegt.</span></h1><p class=\"ds-lead\">Barracuda USV: seit 2025 im Einsatz.</p><p class=\"ds-pub\">DefenceTech Systems GmbH · Berlin</p></div>",
+      "css": ".ds-cart{background:#fff;border:4px double #0f2533;padding:2rem 2.25rem;box-shadow:0 10px 30px -18px rgba(15,37,51,.45);font-family:Geologica,system-ui,sans-serif;color:#0f2533;max-width:36rem}.ds-cart h1{margin:0;font-size:3rem;font-weight:720;letter-spacing:-.03em;line-height:1.02}.ds-cart h1 span{display:block;font-weight:380;font-style:oblique 10deg;color:#255f8a;letter-spacing:-.02em}.ds-lead{margin:1.25rem 0 0;font-size:1.125rem;line-height:1.55;color:#3a5263}.ds-pub{margin:1.25rem 0 0;padding-top:.9rem;border-top:1px solid #b8cad6;font-size:.875rem;color:#3a5263}"
+    },
+    {
+      "name": "Nachricht mit Vermerknummer",
+      "kind": "custom",
+      "refersTo": "notice-number",
+      "description": "Belegter Einsatz: Nummer, Datum, Titel, Quelle; hervorgehoben, wenn der Kartenvermerk aktiv ist.",
+      "html": "<div class=\"ds-notice is-lit\"><span class=\"ds-n\">5</span><div><p class=\"ds-d\">07/2026</p><p class=\"ds-t\">Offizielle Vorführung der ukrainischen Marine</p><a class=\"ds-s\" href=\"#\">Quelle: ArmyInform</a></div></div>",
+      "css": ".ds-notice{display:grid;grid-template-columns:3rem minmax(0,1fr);gap:1.25rem;padding:1.5rem 0 1.75rem;border-bottom:1px solid #b8cad6;font-family:Geologica,system-ui,sans-serif;color:#0f2533;transition:background-color .3s}.ds-notice.is-lit{background:linear-gradient(90deg,#f7e4ee,transparent 70%)}.ds-n{width:2.5rem;height:2.5rem;border-radius:50%;background:#a3135f;color:#fff;display:grid;place-items:center;font-weight:700;box-shadow:0 0 0 4px #f7e4ee}.ds-d{margin:0;font-size:.875rem;font-weight:600;color:#a3135f;font-feature-settings:'tnum' 1;letter-spacing:.02em}.ds-t{margin:.25rem 0 0;font-size:1.1875rem;font-weight:480;line-height:1.35}.ds-s{display:inline-block;margin-top:.6rem;font-size:.875rem;color:#3a5263}.ds-s:hover{color:#a3135f}"
+    },
+    {
+      "name": "Platzhalter",
+      "kind": "chip",
+      "refersTo": "placeholder",
+      "description": "Noch nicht gelieferte Kennzahl, absichtlich unfertig markiert.",
+      "html": "<span class=\"ds-ph\">[N Boote pro Monat]</span>",
+      "css": ".ds-ph{font-family:Geologica,system-ui,sans-serif;color:#a3135f;background:#f7e4ee;border:1px dashed #a3135f;padding:.05em .35em;border-radius:2px;font-weight:600;white-space:nowrap}"
+    },
+    {
+      "name": "Kursroute",
+      "kind": "custom",
+      "description": "Ablauf als gestrichelte Magenta-Route mit Wegpunkten; Ziel gefüllt.",
+      "html": "<ol class=\"ds-route\"><li><span class=\"ds-wp\"></span><strong>Anfrage</strong></li><li><span class=\"ds-wp\"></span><strong>NDA</strong></li><li><span class=\"ds-wp\"></span><strong>Datenraum</strong></li><li><span class=\"ds-wp\"></span><strong>Gespräch</strong></li></ol>",
+      "css": ".ds-route{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;position:relative;font-family:Geologica,system-ui,sans-serif;color:#0f2533}.ds-route::before{content:'';position:absolute;left:.7rem;right:0;top:.7rem;border-top:2.5px dashed #a3135f}.ds-route li{position:relative;padding-top:2.4rem}.ds-wp{position:absolute;top:0;left:0;width:1.4rem;height:1.4rem;border-radius:50%;background:#fff;border:2.5px solid #a3135f}.ds-route li:last-child .ds-wp{background:#a3135f}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Die Seekarte des Nachweises",
+    "overview": "Die Seite ist eine amtliche Seekarte mit Nachrichten für Seefahrer. Tiefwasser-Weiß ist der Grund, Flachwasser-Blau liegt als flächige Bänder darüber, Land-Ocker trägt Landflächen und den Fuß, und ein einziger Magenta-Aufdruck markiert alles, was ein Vermerk, eine Route oder eine Handlung ist. Jede Behauptung steht wie ein Kartenvermerk an ihrem Ort und trägt ihre Quelle; die Karte im ersten Bildschirm und die nummerierte Nachrichtenliste darunter sind dasselbe Material in zwei Darstellungen.\n\nDie Dichte ist die einer gedruckten Karte: ruhige Flächen, feine Linien (1px in Peilungsgrau, 2px in Kartenschwarz für Abschnittsköpfe), Text in einer einzigen Schriftfamilie, Ziffern tabellarisch. Gliederung entsteht durch Linien, Flächenwechsel und Rahmen, nicht durch Karten mit Schatten oder Icon-Raster. Abgelehnt sind ausdrücklich die Branchenvorlage aus dunklem Navy mit Cyan-HUD, der Foto-Hero und das Icon-Kartenraster.\n\nDie Welt wurde von Impeccable gewählt (Seekarte, seed:99e11605f62e6ca1), nicht aus einem Katalog übernommen; dieses Dokument beschreibt den gebauten Stand vom 2026-12-07.",
+    "keyCharacteristics": [
+      "Eine Schriftfamilie (Geologica, variabel): aufrecht für Land und Text, geneigt für Wasserbezeichnungen.",
+      "Magenta ist der einzige Aufdruck: Vermerke, Routen, Handlung, Fokus, Platzhalter.",
+      "Flächen statt Karten: Abschnitte wechseln zwischen Tiefwasser, Flachwasser und Land.",
+      "Kartengerät als Komponenten: Titelfeld mit Doppelrahmen, Rahmenleiste mit Gradeinteilung, Zeichenerklärung, Maßstabsleiste, Kursroute mit Wegpunkten.",
+      "Nachweis vor Wirkung: Zahlen ohne Beleg erscheinen nur als markierte Platzhalter."
+    ],
+    "rules": [
+      {
+        "name": "Die Ein-Aufdruck-Regel",
+        "body": "Magenta ist die einzige Akzentfarbe. Alles Magentafarbene ist entweder ein Vermerk (belegtes Ereignis, Platzhalter, Route) oder eine Handlung. Keine zweite Akzentfarbe, kein Magenta als Dekor.",
+        "section": "colors"
+      },
+      {
+        "name": "Die Flächen-Regel",
+        "body": "Abschnitte unterscheiden sich durch die Kartenfläche, auf der sie liegen (Tiefwasser, Flachwasser, Land), nicht durch Schatten oder Kartenkacheln.",
+        "section": "colors"
+      },
+      {
+        "name": "Die Neigungs-Regel",
+        "body": "Geneigte Schrift bedeutet Wasser oder Anmerkung (Gewässernamen, Lotungen, zweite H1-Zeile, Kartennotizen). Sie wird nie zur bloßen Betonung verwendet.",
+        "section": "typography"
+      },
+      {
+        "name": "Die Lotungs-Regel",
+        "body": "Jede Zahl, die gelesen oder verglichen wird (Daten, Längen, Kennzahlen), steht in tabellarischen Ziffern.",
+        "section": "typography"
+      },
+      {
+        "name": "Die Auflage-Regel",
+        "body": "Ein Schatten ist nur erlaubt, wo ein Papier wirklich auf der Karte liegt. Inhaltsfelder im Fluss der Seite bleiben flach und werden durch 1px-Rahmen in Kartenschwarz begrenzt.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do zeige Zahlen, die noch nicht geliefert sind, ausschließlich als markierte Platzhalter (`.ph`, eckige Klammern, gestrichelter Magenta-Rand) – in allen drei Sprachen gleich.",
+      "Do formuliere Rechte überall gleich: „exklusives Vermarktungsrecht gesichert / Übertragung vorgesehen“ (bzw. die freigegebene Entsprechung in EN und UK).",
+      "Do stelle Einsatzorte nur schematisch und regional dar und trage die Kartenanmerkung „Schematische Darstellung, keine Positionsangaben“ mit.",
+      "Do verknüpfe jede belegte Aussage mit ihrer Quelle, wie einen Kartenvermerk mit seiner Nachricht.",
+      "Do verwende Kartengerät für neue Inhalte: Zeichenerklärung für Zustände, Kursroute für Abläufe, Maßstabsleiste für Größen, Flächenwechsel für Abschnitte.",
+      "Do halte Tippflächen bei mindestens 2.75rem (44px) und Fokus als 2px-Magenta-Ring."
+    ],
+    "donts": [
+      "Don't nenne Personen oder Partner auf der Website (keine Namen, keine Team-Fotos); Ausnahme sind nur die gesetzlichen Angaben im Impressum.",
+      "Don't schreibe, die GmbH „halte die Rechte“ oder sei „Rechteinhaberin“.",
+      "Don't zeige genaue Positionen, Koordinaten oder erkennbare Einsatzpunkte; die Karte ist schematisch.",
+      "Don't erfinde Kennzahlen, Testimonials, Kundennamen oder Zertifizierungen.",
+      "Don't führe eine zweite Akzentfarbe oder ein dunkles Navy-Thema mit Cyan-HUD ein.",
+      "Don't baue Icon-Kartenraster oder einen Foto-Hero; die Karte ist der erste Bildschirm.",
+      "Don't vergrößere Feldaufnahmen über ihre natürliche Breite.",
+      "Don't setze Schatten auf Felder im Seitenfluss; nur Papiere, die auf der Karte liegen, tragen die Kartenauflage."
+    ]
+  }
+}
